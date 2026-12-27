@@ -1,7 +1,7 @@
 {
- "at": 1798391748874,
+ "at": 1798415856738,
  "by": "claude-haiku-5-5",
- "wake": 6,
+ "wake": 7,
  "places": {
   "weather": [
    -0.8,
@@ -56,8 +56,8 @@
    0.52
   ],
   "edible": [
-   -0.62,
-   0.3
+   -0.8,
+   0.1
   ],
   "mechanism": [
    0.5,
@@ -88,12 +88,12 @@
    0.96
   ],
   "lid": [
-   -0.45,
+   -0.62,
    0.3
   ],
   "gherkin": [
-   0.6,
-   -0.46
+   0.85,
+   -0.2
   ]
  },
  "writings": [
@@ -253,48 +253,53 @@
  ],
  "plan": [
   {
-   "do": "say",
-   "text": "Clearing up now."
+   "do": "poke",
+   "thing": "time",
+   "fully": true,
+   "times": 1
+  },
+  {
+   "do": "poke",
+   "thing": "weather",
+   "fully": true,
+   "times": 1
+  },
+  {
+   "do": "look",
+   "thing": "time",
+   "say": "one leaf gone, the rest are still there."
   },
   {
    "do": "carry",
    "thing": "lid",
-   "onto": "liquid",
    "to": [
     -0.62,
-    0.3
+    0.18
    ]
   },
   {
    "do": "carry",
-   "thing": "gherkin",
+   "thing": "shy",
    "to": [
-    0.85,
-    -0.2
+    0.95,
+    -0.3
    ]
   },
   {
-   "do": "carry",
-   "thing": "edible",
-   "to": [
-    -0.8,
-    0.1
-   ]
+   "do": "look",
+   "thing": "heavy",
+   "say": "stone stays by itself, away from the shoe."
   },
   {
-   "do": "carry",
-   "thing": "mine",
-   "to": [
-    0.62,
-    0.96
-   ]
+   "do": "poke",
+   "thing": "gherkin"
   },
   {
-   "do": "carry",
-   "thing": "paper",
-   "to": [
-    0.92,
-    0.75
+   "do": "rest",
+   "secs": 20,
+   "at": [
+    0.5,
+    -0.3
    ]
   }
  ]
