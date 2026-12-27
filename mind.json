@@ -1,7 +1,7 @@
 {
- "at": 1798391053556,
+ "at": 1798391256374,
  "by": "claude-haiku-5-5",
- "wake": 4,
+ "wake": 5,
  "places": {
   "weather": [
    -0.8,
@@ -90,6 +90,10 @@
   "lid": [
    -0.45,
    0.3
+  ],
+  "gherkin": [
+   0.6,
+   -0.46
   ]
  },
  "writings": [
@@ -180,29 +184,90 @@
  "plan": [
   {
    "do": "say",
-   "text": "Got the letter. Moving the gherkin onto the cushion."
+   "text": "Letter received. Drawing a cheeky face on the level."
   },
   {
-   "do": "carry",
-   "thing": "gherkin",
-   "onto": "soft",
-   "to": [
-    0.6,
-    -0.46
-   ]
+   "do": "draw",
+   "thing": "level",
+   "drawing": {
+    "colour": "blue",
+    "strokes": [
+     [
+      [
+       0.2,
+       -0.25
+      ],
+      [
+       0.3,
+       -0.3
+      ],
+      [
+       0.4,
+       -0.25
+      ]
+     ],
+     [
+      [
+       -0.4,
+       0.15
+      ],
+      [
+       -0.2,
+       0.3
+      ],
+      [
+       0,
+       0.35
+      ],
+      [
+       0.2,
+       0.3
+      ],
+      [
+       0.4,
+       0.15
+      ]
+     ],
+     [
+      [
+       -0.05,
+       0.33
+      ],
+      [
+       -0.05,
+       0.55
+      ],
+      [
+       0.05,
+       0.55
+      ],
+      [
+       0.05,
+       0.33
+      ]
+     ]
+    ],
+    "circles": [
+     [
+      -0.3,
+      -0.25,
+      0.08
+     ]
+    ],
+    "text": "",
+    "z": 0
+   }
+  },
+  {
+   "do": "poke",
+   "thing": "weather",
+   "fully": true,
+   "times": 1
   },
   {
    "do": "look",
-   "thing": "shy",
-   "say": "still holding still, the 4 is showing."
-  },
-  {
-   "do": "carry",
-   "thing": "lid",
-   "to": [
-    -0.45,
-    0.3
-   ]
+   "thing": "level",
+   "say": "the face is on the level now."
   }
  ]
 }
