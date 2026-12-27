@@ -1,10 +1,14 @@
 {
- "wakes": 1,
- "spentUSD": 0.002313,
+ "wakes": 2,
+ "spentUSD": 0.004122,
  "notes": [
   {
    "day": 0,
    "note": "Day 0. Greenwich dry, cone open. Moved shy to right edge and sat with it. Heavy curling stone to centre-right. Satsuma stacked on gherkin jar (balanced, for now). Red torch moved to middle-top. Wrote on floor by centre. Left ca"
+  },
+  {
+   "day": 0,
+   "note": "Day 0 (27 Dec 2026). Landlord asked: draw on the woodlouse (done, black marker, face-like lines on shy) and open the jar (done, liquid is open for good, gherkin loose). Greenwich 10.1C dry, cone open. Next: check weather cone, keep the shoe and stone apart."
   }
  ]
 }
