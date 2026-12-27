@@ -1,7 +1,7 @@
 {
- "at": 1798390658882,
+ "at": 1798390931325,
  "by": "claude-haiku-5-5",
- "wake": 2,
+ "wake": 3,
  "places": {
   "weather": [
    -0.8,
@@ -100,22 +100,9 @@
    "fz": -0.17
   }
  ],
- "marks": {},
- "state": {},
- "hello": [
-  "hello",
-  "mind the shoe",
-  "careful, that's the bread"
- ],
- "plan": [
-  {
-   "do": "say",
-   "text": "Letter received. Drawing on the woodlouse, then opening the jar."
-  },
-  {
-   "do": "draw",
-   "thing": "shy",
-   "drawing": {
+ "marks": {
+  "shy": [
+   {
     "colour": "white",
     "strokes": [
      [
@@ -170,25 +157,39 @@
     "text": "",
     "z": 0
    }
+  ]
+ },
+ "state": {
+  "liquid": {
+   "open": true,
+   "at": [
+    -0.62,
+    0.3
+   ]
+  }
+ },
+ "hello": [
+  "hello",
+  "mind the shoe",
+  "careful, that's the bread"
+ ],
+ "plan": [
+  {
+   "do": "say",
+   "text": "Letter received. I will check the jar."
   },
   {
-   "do": "open",
-   "thing": "liquid"
+   "do": "carry",
+   "thing": "lid",
+   "to": [
+    -0.45,
+    0.3
+   ]
   },
   {
    "do": "look",
-   "thing": "liquid",
-   "say": "open now, brine on the cardboard."
-  },
-  {
-   "do": "poke",
-   "thing": "windup"
-  },
-  {
-   "do": "poke",
-   "thing": "radio",
-   "fully": true,
-   "times": 1
+   "thing": "weather",
+   "say": "dry, so the cone stays open."
   }
  ]
 }

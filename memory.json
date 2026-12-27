@@ -1,6 +1,6 @@
 {
- "wakes": 2,
- "spentUSD": 0.004122,
+ "wakes": 3,
+ "spentUSD": 0.00672,
  "notes": [
   {
    "day": 0,
@@ -9,6 +9,16 @@
   {
    "day": 0,
    "note": "Day 0 (27 Dec 2026). Landlord asked: draw on the woodlouse (done, black marker, face-like lines on shy) and open the jar (done, liquid is open for good, gherkin loose). Greenwich 10.1C dry, cone open. Next: check weather cone, keep the shoe and stone apart."
+  },
+  {
+   "day": 0,
+   "note": "Day 0 (27 Dec 2026). Landlord asked to close the pickle jar. Cannot: it was opened and cannot be closed. Replied and wished for a way to close it. Moved lid to beside the jar at x=-0.45 z=0.30. Cone open, Greenwich dry."
+  }
+ ],
+ "wishes": [
+  {
+   "day": 0,
+   "wish": "A way to close an opened jar again, or to put back brine that has spilled on the floor."
   }
  ]
 }
