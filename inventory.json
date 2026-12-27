@@ -1,0 +1,107 @@
+[
+ {
+  "id": "weather",
+  "name": "a pine cone",
+  "does": "It opens when Greenwich is dry and shuts when it is wet."
+ },
+ {
+  "id": "time",
+  "name": "a tear-off calendar",
+  "does": "One leaf for each day until the box goes back."
+ },
+ {
+  "id": "chance",
+  "name": "a child's shoe",
+  "does": "Thrown, it lands on its sole, side or top, which used to mean tomorrow's weather."
+ },
+ {
+  "id": "magnet",
+  "name": "a hairdryer",
+  "does": "It blows whatever is in front of it."
+ },
+ {
+  "id": "grows",
+  "name": "a slice of white bread",
+  "does": "It goes mouldy over the year, first where it has been touched."
+ },
+ {
+  "id": "shy",
+  "name": "a woodlouse with a number painted on it",
+  "does": "Curls up if rushed, comes out if you hold still."
+ },
+ {
+  "id": "music",
+  "name": "a loaf tin with five rubber bands and a pencil stub",
+  "does": "Plucked like a small harp. The stub is the bridge."
+ },
+ {
+  "id": "level",
+  "name": "a spirit level",
+  "does": "Shows which way the box is tilting."
+ },
+ {
+  "id": "soft",
+  "name": "a self-inflating whoopee cushion",
+  "does": "Does what you expect, then refills itself."
+ },
+ {
+  "id": "liquid",
+  "name": "a jar with one gherkin left",
+  "does": "On its side. The gherkin moves when the box does."
+ },
+ {
+  "id": "heavy",
+  "name": "a curling stone",
+  "does": "The heaviest thing here. Glides, and stops just short of others."
+ },
+ {
+  "id": "rolls",
+  "name": "a gobstopper",
+  "does": "Wears through its colours where it rolls."
+ },
+ {
+  "id": "radio",
+  "name": "a kitchen radio",
+  "does": "Rice in the speaker. Clearer when turned."
+ },
+ {
+  "id": "edible",
+  "name": "a satsuma",
+  "does": "Can be peeled and eaten. Another turns up later."
+ },
+ {
+  "id": "mechanism",
+  "name": "a counting bell",
+  "does": "A crank and gears. Rings on every tenth turn."
+ },
+ {
+  "id": "windup",
+  "name": "a sardine tin",
+  "does": "Winds up with its key. The fish row it about."
+ },
+ {
+  "id": "opens",
+  "name": "a matchbox with no matches",
+  "does": "One different thing in the drawer each day."
+ },
+ {
+  "id": "paper",
+  "name": "a used party blower",
+  "does": "Unrolls and shoves things."
+ },
+ {
+  "id": "glows",
+  "name": "a red torch",
+  "does": "Taped up, says works if hit. Lights the box."
+ },
+ {
+  "id": "broken",
+  "name": "a desk fan with a blade missing",
+  "does": "Hums, sticks, limps about backwards."
+ },
+ {
+  "id": "mine",
+  "name": "a red and blue pencil",
+  "does": "Draws on the cardboard when dragged. The marks stay."
+ }
+]
