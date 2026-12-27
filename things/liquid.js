@@ -3,7 +3,7 @@ export default function(api){
   const {THREE,mat,tex,sound,clamp,lerp,rnd}=api,V=THREE.Vector3,g=new THREE.Group();
   g.userData.size=new V(1.88,.96,.96);
   // the jar lies along local x. the brine lives in a cylinder of radius R, half length H, centred at x=CX
-  const R=.44,H=.71,CX=-.17,FILL=.46,age=api.day/365;
+  const R=.44,H=.71,CX=-.17,age=api.day/365;
   // ---- what every wet shader needs to know. all vectors are world directions, positions relative to the jar
   const U={uC:{value:new V()},uN:{value:new V(0,1,0)},uA:{value:new V(1,0,0)},uT1:{value:new V(1,0,0)},uT2:{value:new V(0,0,1)},uD:{value:0},
     uW:{value:new THREE.Vector4()},uR:{value:new THREE.Vector4(0,0,0,9)},uK:{value:2.3},uM:{value:0},uF:{value:0},uL:{value:1},uB:{value:new THREE.Color('#b4bd1e').lerp(new THREE.Color('#b3a040'),age)}};
@@ -78,8 +78,8 @@ export default function(api){
   // ---- lid, with the little button that is meant to stay down
   const red=mat('#c22a1c',{roughness:.32,metalness:.15}),rg=new THREE.CylinderGeometry(.475,.485,.27,64,1,true),rp=rg.attributes.position;
   for(let i=0;i<rp.count;i++){const k=(i%65)%2?1.006:.985;rp.setX(i,rp.getX(i)*k);rp.setZ(i,rp.getZ(i)*k)}rg.computeVertexNormals();
-  const lid=put(alongX(rg),red,.775);
-  put(alongX(new THREE.LatheGeometry([[.472,0],[.45,.035],[.40,.035],[.38,.012],[.17,.012]].map(a=>new THREE.Vector2(...a)),30)),red,.91);
+  const lidParts=[];const lid=put(alongX(rg),red,.775);
+  const lid2=put(alongX(new THREE.LatheGeometry([[.472,0],[.45,.035],[.40,.035],[.38,.012],[.17,.012]].map(a=>new THREE.Vector2(...a)),30)),red,.91);
   const button=put(alongX(new THREE.LatheGeometry([[.175,0],[.15,.018],[.0,.03]].map(a=>new THREE.Vector2(...a)),18)),red,.918);
   // ---- masking tape
   const label=tex(150,360,(x,w,h)=>{x.fillStyle='#ecdfb4';x.fillRect(0,0,w,h);for(let i=0;i<60;i++){x.fillStyle=`rgba(120,90,40,${rnd()*.09})`;x.fillRect(0,rnd()*h,w,1+rnd()*2)}
@@ -89,9 +89,9 @@ export default function(api){
   const n=U.uN.value,A=U.uA.value,T1=U.uT1.value,T2=U.uT2.value,W=U.uW.value,rip=U.uR.value,dn=new V(),dW=new V(),G=new V(0,-14,0),acc=new V(),raw=new V(),pv=new V(),hat=new V(),om=new V(),wp=new V(),a1=new V(),a2=new V(),a3=new V(),qi=new THREE.Quaternion(),mb=new THREE.Matrix4(),Z=new V();
   const N=600,sx=new Float32Array(N*3),so=new Float32Array(N);for(let i=0;i<N;i++){const r=R*Math.sqrt((i+.5)/N),a=i*2.39996,x=CX+H*(2*((i*.7548777)%1)-1);sx.set([x,Math.cos(a)*r,Math.sin(a)*r],i*3)}
   const gp=new V(CX,0,0),gv=new V(),nl=new V(9,9,9);let phi=0,dphi=0,yaw=0,dyaw=0,first=true,murk=0,froth=0,D=0,T=0,touched=-99,cool=0,knock=0,tapped=0,told=false,pop=0,prevDn=0,up=0,life=0;
-  const live=()=>T-touched<20;
+  let FILL=.46,opened=false,spill=null;const live=()=>T-touched<20;
   const waveAt=v=>{const s=(v.dot(T1)-CX)/H,k=v.dot(T2)/R;return -W.x*Math.cos(Math.PI*s)+W.y*Math.cos(1.5*Math.PI*(s+1))-W.z*Math.cos(Math.PI*k)};
-  function level(){a1.copy(n).applyQuaternion(qi.copy(g.quaternion).invert());if(a1.distanceToSquared(nl)<1e-7)return;nl.copy(a1);for(let i=0;i<N;i++)so[i]=sx[i*3]*a1.x+sx[i*3+1]*a1.y+sx[i*3+2]*a1.z;so.sort();const k=FILL*N|0;D=(so[k-2]+so[k-1]+so[k]+so[k+1]+so[k+2])/5}
+  function level(){a1.copy(n).applyQuaternion(qi.copy(g.quaternion).invert());if(a1.distanceToSquared(nl)<1e-7)return;nl.copy(a1);for(let i=0;i<N;i++)so[i]=sx[i*3]*a1.x+sx[i*3+1]*a1.y+sx[i*3+2]*a1.z;so.sort();const k=Math.max(3,FILL*N|0);D=(so[k-2]+so[k-1]+so[k]+so[k+1]+so[k+2])/5}
   function flow(h){ // one small slice of time
     const gm=G.length();hat.copy(G).multiplyScalar(-1/Math.max(gm,.01));
     dn.addScaledVector(a1.copy(hat).addScaledVector(n,-hat.dot(n)),gm*1.35*h);dn.addScaledVector(a1.crossVectors(om,n),.9*h);dn.multiplyScalar(Math.exp(-1.15*h));dn.clampLength(0,9);
@@ -114,14 +114,28 @@ export default function(api){
   return {name:'the last gherkin',by:'a Claude who wanted one thing you could shake',mesh:g,mass:1.8,friction:.3,bounce:.16,sound:'glass',
     // small feet of nothing at each end, so it will not stand up for long
     shape:[{cyl:[.48,1.82],rot:[0,0,Math.PI/2]},{sphere:.3,at:[-.70,0,0]},{sphere:.3,at:[.70,0,0]}],
+    // opened once, by request, for everybody, for good
+    become(s,now,spawn){if(!s.open||opened)return;opened=true;touched=T;for(const o of[lid,lid2,button,gherkin])o.visible=false;const b=api.me.body,d=new V(1,0,0).applyQuaternion(g.quaternion.clone().copy(b.quaternion));d.y=0;d.normalize();
+      const at=k=>[clamp(b.position.x+d.x*k,-api.room.w/2+.7,api.room.w/2-.7),clamp(b.position.z+d.z*k,-api.room.h/2+.7,api.room.h/2-.7)];
+      const bm=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.35});bm.onBeforeCompile=s=>{s.vertexShader=s.vertexShader.replace('void main() {','varying vec3 vOwn;void main() {vOwn=position;');s.fragmentShader=s.fragmentShader.replace('void main() {','varying vec3 vOwn;void main() {').replace('#include <color_fragment>',`#include <color_fragment>
+        float bt=9.;${bites.map(b=>`bt=min(bt,distance(vOwn,vec3(${b.slice(0,3).map(v=>v.toFixed(3))}))-${b[3].toFixed(3)});`).join('')}
+        diffuseColor.rgb=mix(diffuseColor.rgb,mix(vec3(.62,.66,.22),vec3(.93,.9,.58),smoothstep(.008,.001,bt)),smoothstep(.014,.008,bt));`)};
+      const G2=a=>{const m=new THREE.Group();m.add(new THREE.Mesh(gg,bm));return{name:'the gherkin, loose',by:'the jar',mesh:m,mass:.5,sound:'soft',bounce:.25,shape:[{sphere:.2,at:[-.27,0,0]},{sphere:.2,at:[.27,0,0]},{sphere:.21}],tap(){const k=a.me.body;k.velocity.y+=2.4;k.angularVelocity.x+=9*Math.cos(k.position.x);a.sound.noise(.12,{f:480,q:2,vol:.2});a.sound.tone(260,.1,{to:520,vol:.07})}}};
+      const L2=a=>{const m=new THREE.Group(),o=new THREE.Mesh(new THREE.CylinderGeometry(.475,.485,.22,40,1,true),red),c=new THREE.Mesh(new THREE.CylinderGeometry(.45,.47,.05,40),red),u=new THREE.Mesh(new THREE.CylinderGeometry(.15,.18,.03,20),red);o.material.side=THREE.DoubleSide;c.position.y=.11;u.position.y=.15;m.add(o,c,u);return{name:'a red jar lid',by:'the jar',mesh:m,mass:.4,sound:'metal',bounce:.35,shape:{cyl:[.48,.27]},tap(){const k=a.me.body;k.velocity.y+=3.4;k.angularVelocity.set(7,0,5);a.sound.tone(1500,.05,{vol:.1,type:'square'})}}};
+      const p1=at(1.5),p2=at(2.3);spawn('gherkin',G2,now?b.position.x+d.x*1.15:p1[0],.3,now?b.position.z+d.z*1.15:p1[1],now&&[d.x*2.4,1,d.z*2.4]);spawn('lid',L2,now?b.position.x+d.x*1.2:p2[0],now?.9:.2,now?b.position.z+d.z*1.2-.2:p2[1],now&&[d.x*4+1,4,d.z*4]);
+      // the brine goes where brine goes, dries, and leaves a tide mark
+      const pt=[];for(let i=0;i<40;i++){const a=i/40*6.2832;pt.push(1+.16*Math.sin(a*3+1)+.1*Math.sin(a*5)+.06*Math.sin(a*9+2))}const sh=new THREE.Shape(pt.map((r,i)=>new THREE.Vector2(Math.cos(i/40*6.2832)*r,Math.sin(i/40*6.2832)*r)));
+      const wetM=new THREE.MeshStandardMaterial({color:'#8d8a2a',transparent:true,opacity:0,roughness:.08,depthWrite:false}),ringM=new THREE.LineBasicMaterial({color:'#5d3f16',transparent:true,opacity:.5}),pud=new THREE.Mesh(new THREE.ShapeGeometry(sh),wetM),rg2=new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(pt.map((r,i)=>new V(Math.cos(i/40*6.2832)*r,Math.sin(i/40*6.2832)*r,0))),ringM),P=new THREE.Group();P.add(pud,rg2);P.rotation.x=-Math.PI/2;const c0=s.at?[s.at[0]*(api.room.w/2-.8),s.at[1]*(api.room.h/2-.8)]:at(1.6);P.position.set(clamp(c0[0],-api.room.w/2+1.4,api.room.w/2-1.4),.012,clamp(c0[1],-api.room.h/2+1.4,api.room.h/2-1.4));pud.receiveShadow=true;g.parent?.add(P);if(!g.parent)api.me.mesh.parent?.add(P);
+      spill={P,wetM,ringM,t:now?0:99};if(now){sound.noise(1.6,{f:500,q:.8,vol:.22});sound.tone(300,.5,{to:120,vol:.08})}else FILL=.03},
     grab(){touched=T},drop(){touched=T},hit(v){if(v>4)shake(Math.min(6,v-4)*1.2)},
     tap(who){const you=who?.by==='you',b=api.me.body;touched=T;tapped=T;
       let x=(rnd()-.5)*.8,z=.1;if(you&&(api.pointer.x||api.pointer.z)){a1.set(api.pointer.x-b.position.x,0,api.pointer.z-b.position.z);x=a1.dot(T1);z=a1.dot(T2)}
-      if(x>.60){pop=1;sound.tone(1900,.03,{vol:.12,type:'square'});sound.tone(1350,.03,{vol:.1,type:'square',at:.11});sound.noise(.02,{f:3000,vol:.12})}
+      if(x>.60&&!opened){pop=1;sound.tone(1900,.03,{vol:.12,type:'square'});sound.tone(1350,.03,{vol:.1,type:'square',at:.11});sound.noise(.02,{f:3000,vol:.12})}
       else{ // over brine it knocks, over air it rings
         const dry=Math.abs(D)>.02||n.dot(A)**2>.1?clamp(.5+x*n.dot(A)*1.5,0,1):.4;sound.tone(lerp(900,1700,dry),lerp(.09,.4,dry),{vol:.1});sound.noise(.05,{f:600,vol:.1*(1-dry)})}
       rip.set(clamp(x,-.8,.5),clamp(z,-.4,.4),.036,0);const side=z>gp.dot(T2)?1:-1;dphi+=(Math.abs(dphi)>.4?Math.sign(dphi)*3.4:side*2.9)*(you?1:.7);dyaw+=(x-CX)*side*2.2;gv.addScaledVector(T2,-side*.55).addScaledVector(n,-.5);dW.x+=.25;dn.addScaledVector(T2,side*.5)},
     update(dt,t){T=t;const b=api.me.body;if(!(dt>0))return;
+      if(spill){spill.t+=dt;const k=Math.min(1,spill.t/3);FILL=Math.min(FILL,lerp(.46,.03,k));spill.P.scale.setScalar(.25+1.05*Math.sqrt(k));spill.wetM.opacity=.55*Math.min(1,spill.t)*Math.exp(-Math.max(0,spill.t-8)/90)+.13;spill.ringM.opacity=.45*k}
       if(Math.hypot(api.tilt.x,api.tilt.z)>3)touched=t;
       U.uC.value.copy(g.position);A.set(1,0,0).applyQuaternion(g.quaternion);om.set(b.angularVelocity.x,b.angularVelocity.y,b.angularVelocity.z);
       a1.set(b.velocity.x,b.velocity.y,b.velocity.z);if(first){pv.copy(a1);first=false}raw.subVectors(a1,pv).multiplyScalar(1/dt).clampLength(0,70);pv.copy(a1);acc.lerp(raw,.5);
@@ -137,7 +151,7 @@ export default function(api){
       a1.copy(A).lerp(T1,.22).addScaledVector(T2,yaw).normalize();a2.copy(n).addScaledVector(a1,-n.dot(a1));if(a2.lengthSq()<.01)a2.copy(T1).addScaledVector(a1,-T1.dot(a1));a2.normalize();
       const cp=Math.cos(phi),spn=Math.sin(phi);a3.crossVectors(a1,a2);wp.copy(a2).multiplyScalar(cp).addScaledVector(a3,spn);Z.crossVectors(a1,wp);
       mb.makeBasis(a1,wp,Z);gherkin.quaternion.setFromRotationMatrix(mb).premultiply(qi.copy(g.quaternion).invert());gherkin.position.copy(gp).applyQuaternion(qi);
-      if(!told&&t-tapped<3&&Math.cos(phi)<-.6){told=true;api.say('the lid has never been opened')}
+      if(!opened&&!told&&t-tapped<3&&Math.cos(phi)<-.6){told=true;api.say('the lid has never been opened')}
       // seeds sink, or do not
       const stir=Math.min(1,sp*.28+froth*.9);for(let i=0;i<NS;i++){const o=S[i],P=o.p;P.addScaledVector(a1.crossVectors(om,P),dt*.85);const wetq=P.dot(n)<D;
         if(wetq){const f=o.f+t*(2+o.w);P.addScaledVector(n,-(.16+.12*o.w)*dt*(1-stir*.6));P.addScaledVector(T1,(Math.sin(f)*stir*1.1+dn.dot(T1)*-.10)*dt).addScaledVector(T2,(Math.cos(f*1.3)*stir*.8-dn.dot(T2)*.10)*dt).addScaledVector(n,Math.sin(f*.9+i)*stir*.95*dt)}else P.addScaledVector(n,-2.4*dt);

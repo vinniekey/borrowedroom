@@ -58,6 +58,7 @@ export default function(api){
       if(trust>.7&&mode==='out'){flinch=.7;sound.noise(.03,{f:1900,vol:.06});return}
       const was=mode;curl(.015);if(was==='ball'&&c>.9){me.velocity.x+=(me.position.x-pointer.x)*5+(Math.random()-.5);me.velocity.z+=(me.position.z-pointer.z)*5+(Math.random()-.5)}
       if(told<2&&scares>1){told++;store.set('told',told);api.say('hold still near it for a bit')}},
+    flat(){return mode!=="ball"&&c<.08},
     grab(){held=true;lastHand=clock;curl(.02)},
     drop(v){held=false;curl(v>8?.05:0,2.2)},
     hit(v){if(v>2.4)curl(0,1.6)},
