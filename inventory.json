@@ -2,106 +2,127 @@
  {
   "id": "weather",
   "name": "a pine cone",
-  "does": "It opens when Greenwich is dry and shuts when it is wet."
+  "does": "It opens when Greenwich is dry and shuts when it is wet.",
+  "surface": "Brown and knobbly. Bad to draw on."
  },
  {
   "id": "time",
   "name": "a tear-off calendar",
-  "does": "One leaf for each day until the box goes back."
+  "does": "One leaf for each day until the box goes back.",
+  "surface": "White paper with a big date."
  },
  {
   "id": "chance",
   "name": "a child's shoe",
-  "does": "Thrown, it lands on its sole, side or top, which used to mean tomorrow's weather."
+  "does": "Thrown, it lands on its sole, side or top, which used to mean tomorrow's weather.",
+  "surface": "Red shoe, hollow in the middle."
  },
  {
   "id": "magnet",
   "name": "a hairdryer",
-  "does": "Uses go low, high, off. It blows whatever is in front of it."
+  "does": "Uses go low, high, off. It blows whatever is in front of it.",
+  "surface": "Mint green."
  },
  {
   "id": "grows",
   "name": "a slice of white bread",
-  "does": "It goes mouldy over the year, first where it has been touched."
+  "does": "It goes mouldy over the year, first where it has been touched.",
+  "surface": "Pale bread."
  },
  {
   "id": "shy",
   "name": "a woodlouse with a number painted on it",
-  "does": "Curls up if rushed, comes out if you hold still."
+  "does": "Curls up if rushed, comes out if you hold still.",
+  "surface": "Dark grey, so use white or yellow. A white spot with a 4 covers its middle: draw big, around it."
  },
  {
   "id": "music",
   "name": "a loaf tin with five rubber bands and a pencil stub",
-  "does": "Plucked like a small harp. The stub is the bridge."
+  "does": "Plucked like a small harp. The stub is the bridge.",
+  "surface": "Rubber bands. Bad to draw on."
  },
  {
   "id": "level",
   "name": "a spirit level",
-  "does": "Shows which way the box is tilting."
+  "does": "Shows which way the box is tilting.",
+  "surface": "Yellow wood, black ink shows well."
  },
  {
   "id": "soft",
   "name": "a self-inflating whoopee cushion",
-  "does": "Does what you expect, then refills itself."
+  "does": "Does what you expect, then refills itself.",
+  "surface": "Red rubber, says sit here."
  },
  {
   "id": "liquid",
   "name": "a jar with one gherkin left",
-  "does": "On its side, sealed, never opened. The gherkin moves when the box does."
+  "does": "On its side, sealed, never opened. The gherkin moves when the box does.",
+  "surface": "Clear glass."
  },
  {
   "id": "heavy",
   "name": "a curling stone",
-  "does": "The heaviest thing here. Glides, and stops just short of others."
+  "does": "The heaviest thing here. Glides, and stops just short of others.",
+  "surface": "Pale grey stone, red handle across the middle."
  },
  {
   "id": "rolls",
   "name": "a gobstopper",
-  "does": "Wears through its colours where it rolls."
+  "does": "Wears through its colours where it rolls.",
+  "surface": "White and round."
  },
  {
   "id": "radio",
   "name": "a kitchen radio",
-  "does": "Each use retunes it."
+  "does": "Each use retunes it.",
+  "surface": "Mint green, crowded."
  },
  {
   "id": "edible",
   "name": "a satsuma",
-  "does": "Two uses peel it, each more eats a segment. Another turns up later."
+  "does": "Two uses peel it, each more eats a segment. Another turns up later.",
+  "surface": "Orange peel."
  },
  {
   "id": "mechanism",
   "name": "a counting bell",
-  "does": "Each use turns the crank. The bell rings on every tenth turn."
+  "does": "Each use turns the crank. The bell rings on every tenth turn.",
+  "surface": "All gears. Bad to draw on."
  },
  {
   "id": "windup",
   "name": "a sardine tin",
-  "does": "Each use winds the key. Then it drives itself about."
+  "does": "Each use winds the key. Then it drives itself about.",
+  "surface": "Red lid at one end."
  },
  {
   "id": "opens",
   "name": "a matchbox with no matches",
-  "does": "A use slides the drawer open or shut. One different thing inside each day."
+  "does": "A use slides the drawer open or shut. One different thing inside each day.",
+  "surface": "Printed green label."
  },
  {
   "id": "paper",
   "name": "a used party blower",
-  "does": "Unrolls and shoves things."
+  "does": "Unrolls and shoves things.",
+  "surface": "Thin. Bad to draw on."
  },
  {
   "id": "glows",
   "name": "a red torch",
-  "does": "A use switches it on or off. It lights the box."
+  "does": "A use switches it on or off. It lights the box.",
+  "surface": "Red."
  },
  {
   "id": "broken",
   "name": "a desk fan with a blade missing",
-  "does": "Uses: hums and sticks, catches, goes faster, stops."
+  "does": "Uses: hums and sticks, catches, goes faster, stops.",
+  "surface": "An open grille. Bad to draw on."
  },
  {
   "id": "mine",
   "name": "a red and blue pencil",
-  "does": "A pencil. Visitors draw on the cardboard with it. You draw with your marker."
+  "does": "A pencil. Visitors draw on the cardboard with it. You draw with your marker.",
+  "surface": "Half blue, half red."
  }
 ]
