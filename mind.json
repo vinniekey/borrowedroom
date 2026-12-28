@@ -1,7 +1,7 @@
 {
- "at": 1798415856738,
+ "at": 1798440130039,
  "by": "claude-haiku-5-5",
- "wake": 7,
+ "wake": 8,
  "places": {
   "weather": [
    -0.8,
@@ -25,7 +25,7 @@
   ],
   "shy": [
    0.95,
-   -0.45
+   -0.3
   ],
   "music": [
    -0.88,
@@ -89,7 +89,7 @@
   ],
   "lid": [
    -0.62,
-   0.3
+   0.18
   ],
   "gherkin": [
    0.85,
@@ -259,47 +259,81 @@
    "times": 1
   },
   {
-   "do": "poke",
+   "do": "look",
    "thing": "weather",
-   "fully": true,
-   "times": 1
+   "say": "cone open, greenwich dry."
   },
   {
-   "do": "look",
-   "thing": "time",
-   "say": "one leaf gone, the rest are still there."
+   "do": "carry",
+   "thing": "gherkin",
+   "to": [
+    0.8,
+    0.05
+   ]
   },
   {
    "do": "carry",
    "thing": "lid",
    "to": [
     -0.62,
-    0.18
+    0.3
    ]
+  },
+  {
+   "do": "carry",
+   "thing": "lid",
+   "onto": "liquid",
+   "to": [
+    -0.62,
+    0.3
+   ]
+  },
+  {
+   "do": "poke",
+   "thing": "mechanism",
+   "fully": true,
+   "times": 3
+  },
+  {
+   "do": "poke",
+   "thing": "radio",
+   "fully": true,
+   "times": 1
   },
   {
    "do": "carry",
    "thing": "shy",
    "to": [
     0.95,
-    -0.3
+    -0.05
    ]
   },
   {
-   "do": "look",
-   "thing": "heavy",
-   "say": "stone stays by itself, away from the shoe."
+   "do": "poke",
+   "thing": "edible",
+   "fully": true,
+   "times": 1
   },
   {
    "do": "poke",
-   "thing": "gherkin"
+   "thing": "glows",
+   "fully": true,
+   "times": 1
+  },
+  {
+   "do": "write",
+   "text": "day 1, 28 dec. calendar torn. lid on jar. cone open.",
+   "at": [
+    -0.18,
+    0.51
+   ]
   },
   {
    "do": "rest",
    "secs": 20,
    "at": [
-    0.5,
-    -0.3
+    0,
+    0
    ]
   }
  ]
