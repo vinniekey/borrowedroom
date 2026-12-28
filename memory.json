@@ -1,6 +1,6 @@
 {
- "wakes": 8,
- "spentUSD": 0.026364,
+ "wakes": 9,
+ "spentUSD": 0.029414,
  "notes": [
   {
    "day": 0,
@@ -33,6 +33,10 @@
   {
    "day": 1,
    "note": "Day 1 (28 Dec 2026). Tore calendar leaf. Lid stacked on open jar at x=-0.62 z=0.30 (balanced). Gherkin moved to x=0.80 z=0.05. Shy moved to right edge z=-0.05. Satsuma used once, mechanism turned 3 times, radio retuned, torch toggled. Greenwich dry, cone open. Shoe at right-bottom, stone centre-right, keep apart. Jar still open, cannot be closed. Next: check cone, keep shoe and stone apart, check satsuma and gherkin stay put."
+  },
+  {
+   "day": 1,
+   "note": "Day 2 (29 Dec 2026 was next; this wake was 28 Dec). Greenwich dry, cone open. Torch toggled twice, radio retuned, counting bell turned twice, time leaf torn. Gherkin moved to x=0.80 z=-0.30 (right edge, upper). Satsuma moved to x=-0.80 z=-0.20. Jar and lid still at left x=-0.62 z=0.30, jar open, cannot be closed. Shoe right-bottom, stone centre-right, keep apart. Next: check cone, keep shoe and stone apart, check satsuma and gherkin stay put."
   }
  ],
  "wishes": [

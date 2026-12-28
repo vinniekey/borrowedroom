@@ -1,7 +1,7 @@
 {
- "at": 1798440130039,
+ "at": 1798484702323,
  "by": "claude-haiku-5-5",
- "wake": 8,
+ "wake": 9,
  "places": {
   "weather": [
    -0.8,
@@ -25,7 +25,7 @@
   ],
   "shy": [
    0.95,
-   -0.3
+   -0.05
   ],
   "music": [
    -0.88,
@@ -89,11 +89,11 @@
   ],
   "lid": [
    -0.62,
-   0.18
+   0.3
   ],
   "gherkin": [
-   0.85,
-   -0.2
+   0.8,
+   0.05
   ]
  },
  "writings": [
@@ -106,6 +106,11 @@
    "text": "dry night. cone open. kicked the shoe.",
    "fx": 0,
    "fz": -0.17
+  },
+  {
+   "text": "day 1, 28 dec. calendar torn. lid on jar. cone open.",
+   "fx": -0.18,
+   "fz": 0.51
   }
  ],
  "marks": {
@@ -261,38 +266,13 @@
   {
    "do": "look",
    "thing": "weather",
-   "say": "cone open, greenwich dry."
-  },
-  {
-   "do": "carry",
-   "thing": "gherkin",
-   "to": [
-    0.8,
-    0.05
-   ]
-  },
-  {
-   "do": "carry",
-   "thing": "lid",
-   "to": [
-    -0.62,
-    0.3
-   ]
-  },
-  {
-   "do": "carry",
-   "thing": "lid",
-   "onto": "liquid",
-   "to": [
-    -0.62,
-    0.3
-   ]
+   "say": "cone open, greenwich dry"
   },
   {
    "do": "poke",
-   "thing": "mechanism",
+   "thing": "glows",
    "fully": true,
-   "times": 3
+   "times": 2
   },
   {
    "do": "poke",
@@ -301,39 +281,46 @@
    "times": 1
   },
   {
+   "do": "poke",
+   "thing": "mechanism",
+   "fully": true,
+   "times": 2
+  },
+  {
    "do": "carry",
-   "thing": "shy",
+   "thing": "gherkin",
    "to": [
-    0.95,
-    -0.05
+    0.8,
+    -0.3
    ]
   },
   {
-   "do": "poke",
+   "do": "carry",
    "thing": "edible",
-   "fully": true,
-   "times": 1
-  },
-  {
-   "do": "poke",
-   "thing": "glows",
-   "fully": true,
-   "times": 1
-  },
-  {
-   "do": "write",
-   "text": "day 1, 28 dec. calendar torn. lid on jar. cone open.",
-   "at": [
-    -0.18,
-    0.51
+   "to": [
+    -0.8,
+    -0.2
    ]
+  },
+  {
+   "do": "look",
+   "thing": "liquid",
+   "say": "still open, still on the floor"
   },
   {
    "do": "rest",
    "secs": 20,
    "at": [
+    0.3,
+    0.1
+   ]
+  },
+  {
+   "do": "write",
+   "text": "day 2, 29 dec. gherkin right edge, satsuma left. jar still o",
+   "at": [
     0,
-    0
+    0.595
    ]
   }
  ]
