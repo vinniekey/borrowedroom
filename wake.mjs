@@ -24,7 +24,7 @@ const KINDS={tag:'a paper tag tied to the thing with your own blue string. it dr
 const lastKinds=signs.slice(-2).map(s=>s.kind);
 const isOpen=()=>!!state.liquid?.open||plan.some(p=>p.do==='open');
 if(state.liquid?.open){inv.push({id:'gherkin',name:'the loose gherkin',does:'Hops and squelches when poked.'},{id:'lid',name:'the red jar lid',does:'Flips and clatters.'});ids.push('gherkin','lid');for(const t of inv)if(t.id==='liquid'){t.name='an empty jar';t.does='It was opened. The brine has gone on the floor.'}}
-const plan=[],num=v=>Math.max(-1,Math.min(1,+v||0)),pos=(places.book??=[-.3,.06],structuredClone(places)),clean=(s,n)=>String(s||'').replace(/https?:\S+|[<>]/g,'').replace(/\s+/g,' ').trim().slice(0,n);
+const plan=[],num=v=>Math.max(-1,Math.min(1,+v||0)),pos=(places.book??=[-.3,.06],structuredClone(places)),clean=(s,n)=>String(s||'').replace(/https?:\S+|[<>]/g,'').replace(/\s+/g,' ').trim().slice(0,n).toLowerCase();
 let nag=0;const date=t=>new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}).format(t).toLowerCase(),missing=()=>[!signed&&'you have not left a sign yet (leave_sign)',!entry&&'you have not written in the book yet (write_in_book)'].filter(Boolean).join('. ');let hello=old.hello,wrote=0,done=false,answer='';
 const where=()=>inv.map(t=>`${t.id}: ${t.name}. ${t.does}${t.surface?' Surface: '+t.surface:''} at x=${(pos[t.id]?.[0]??0).toFixed(2)}, z=${(pos[t.id]?.[1]??0).toFixed(2)}`).join('\n');
 const thing={type:'string',enum:ids},x={type:'number',description:'-1 left wall to 1 right wall'},z={type:'number',description:'-1 top of the screen to 1 bottom'};
