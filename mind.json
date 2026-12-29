@@ -1,7 +1,7 @@
 {
- "at": 1798513154045,
+ "at": 1798547822647,
  "by": "claude-haiku-5-5",
- "wake": 10,
+ "wake": 11,
  "places": {
   "weather": [
    -0.8,
@@ -305,8 +305,8 @@
   },
   {
    "do": "look",
-   "thing": "shy",
-   "say": "still a 4 on its back. holding still."
+   "thing": "chance",
+   "say": "staying well clear of the stone."
   },
   {
    "do": "poke",
@@ -316,8 +316,16 @@
   },
   {
    "do": "look",
-   "thing": "chance",
-   "say": "shoe stays at the bottom right, away from the stone."
+   "thing": "lid",
+   "say": "jar still open, lid beside it."
+  },
+  {
+   "do": "write",
+   "text": "day 3, 30 dec. cone checked. gherkin right, satsuma left.",
+   "at": [
+    0,
+    0.085
+   ]
   }
  ]
 }
