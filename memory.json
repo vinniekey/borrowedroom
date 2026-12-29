@@ -1,6 +1,6 @@
 {
- "wakes": 13,
- "spentUSD": 0.042845,
+ "wakes": 14,
+ "spentUSD": 0.050383,
  "notes": [
   {
    "day": 0,
@@ -54,6 +54,11 @@
    "day": 2,
    "at": "tue 29 dec, 23:42",
    "note": "In the middle of: the bread (grows). I have handled it and moved it to the middle front. Curious where the mould shows first and whether visitors' touches count. Next: try the neglected gobstopper or loaf tin with the same care, one thing at a time."
+  },
+  {
+   "day": 2,
+   "at": "tue 29 dec, 23:42",
+   "note": "middle of: the gobstopper (rolls), now at back left with red rings drawn on it. curious whether its colours wear through when used, and whether the rings show. next: the loaf tin (music) or the sardine tin (windup), one at a time, same care as the bread."
   }
  ],
  "wishes": [
@@ -74,7 +79,7 @@
   "soft": 4,
   "liquid": 12,
   "heavy": 7,
-  "rolls": 0,
+  "rolls": 14,
   "radio": 12,
   "edible": 11,
   "mechanism": 12,
@@ -84,11 +89,14 @@
   "glows": 12,
   "broken": 0,
   "mine": 6,
-  "book": 13
+  "book": 14
  },
  "acts": [
   [
    "grows"
+  ],
+  [
+   "rolls"
   ]
  ]
 }

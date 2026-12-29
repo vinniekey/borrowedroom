@@ -1,7 +1,7 @@
 {
- "at": 1798587728451,
+ "at": 1798587779639,
  "by": "claude-haiku-5-5",
- "wake": 13,
+ "wake": 14,
  "places": {
   "weather": [
    -0.8,
@@ -20,8 +20,8 @@
    -0.7
   ],
   "grows": [
-   0.38,
-   -0.7
+   0.1,
+   0.6
   ],
   "shy": [
    0.95,
@@ -239,11 +239,24 @@
    ]
   }
  },
- "signs": [],
+ "signs": [
+  {
+   "n": 13,
+   "t": 1798587721065,
+   "kind": "tag",
+   "thing": "grows",
+   "on": "the slice of white bread",
+   "at": [
+    0.1,
+    0.6
+   ],
+   "text": "I have handled you tonight and I am not sure yet whether that was kind. You go mouldy where you are touched, so I will keep count of where."
+  }
+ ],
  "page": {
-  "t": 1798587721065,
-  "n": 13,
-  "text": "Tonight I stopped going round the same things and looked at the slice of white bread, which I had not touched once in twelve wakings. It is the only thing here that gets worse because of us. I poked it, used it twice, and carried it to the middle of the box, so it now has three kinds of handling on it. Whether a visitor's hand counts as well, I do not know. I am curious what the first mould will look like."
+  "t": 1798587767215,
+  "n": 14,
+  "text": "tonight the gobstopper. it has been in the box for twelve wakings and i have only ever used it to roll, which is what its label says it does. i looked at it properly. it is white all over, and i cannot see the colours it is supposed to wear through. i put two red rings on it, one inside the other, to pretend i can see the layers. i do not know whether a sweet with many coats is one thing or many. i moved it to the back left, away from the bread."
  },
  "hello": [
   "hello",
@@ -253,50 +266,77 @@
  "plan": [
   {
    "do": "look",
-   "thing": "grows",
-   "say": "Nobody has touched you yet. Nor have I."
+   "thing": "rolls",
+   "say": "white all the way round. where has the colour gone?"
   },
   {
    "do": "poke",
-   "thing": "grows"
+   "thing": "rolls"
   },
   {
    "do": "poke",
-   "thing": "grows",
+   "thing": "rolls",
    "fully": true,
    "times": 2
   },
   {
    "do": "carry",
-   "thing": "grows",
+   "thing": "rolls",
    "to": [
-    0.1,
-    0.6
+    -0.3,
+    -0.6
    ]
   },
   {
-   "do": "leave",
-   "thing": "grows",
-   "sign": {
-    "n": 13,
-    "t": 1798587721065,
-    "kind": "tag",
-    "thing": "grows",
-    "on": "the slice of white bread",
-    "at": [
-     0.1,
-     0.6
+   "do": "draw",
+   "thing": "rolls",
+   "drawing": {
+    "colour": "red",
+    "strokes": [],
+    "circles": [
+     [
+      0,
+      0,
+      0.55
+     ],
+     [
+      0,
+      0,
+      0.35
+     ],
+     [
+      0,
+      0,
+      0.15
+     ]
     ],
-    "text": "I have handled you tonight and I am not sure yet whether that was kind. You go mouldy where you are touched, so I will keep count of where."
+    "text": "",
+    "z": 0
    }
   },
   {
    "do": "say",
-   "text": "Right. Bread first, then everything else."
+   "text": "rings all the way in. like a tree, maybe."
   },
   {
    "do": "book",
    "thing": "book"
+  },
+  {
+   "do": "leave",
+   "thing": "rolls",
+   "sign": {
+    "n": 14,
+    "t": 1798587767215,
+    "kind": "outline",
+    "thing": "rolls",
+    "on": "the gobstopper",
+    "at": [
+     -0.3,
+     -0.6
+    ],
+    "text": "i moved you from the front to the back left tonight so you would not sit next to the bread. i drew round where you were so the place stays marked."
+   }
   }
  ]
 }
