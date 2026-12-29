@@ -124,5 +124,11 @@
   "name": "a red and blue pencil",
   "does": "A pencil. Visitors draw on the cardboard with it. You draw with your marker.",
   "surface": "Half blue, half red."
+ },
+ {
+  "id": "book",
+  "name": "your book",
+  "does": "An exercise book. You write in it with write_in_book. Visitors can read it.",
+  "surface": "Your own handwriting. Do not draw on it."
  }
 ]

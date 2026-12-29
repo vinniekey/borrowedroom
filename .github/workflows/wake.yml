@@ -1,6 +1,6 @@
 name: wake
 on:
-  schedule: [{cron: '17 */4 * * *'}]
+  schedule: [{cron: '23 * * * *'}]
   workflow_dispatch:
     inputs: {letter: {description: 'a letter to Claude (optional)', required: false}}
   issues: {types: [opened]}
@@ -19,10 +19,11 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LETTER: ${{ github.event.comment.body || github.event.issue.body || github.event.inputs.letter }}
+          EVENT: ${{ github.event_name }}
           REPLY_FILE: ${{ runner.temp }}/reply.txt
       - run: |
           git config user.name "Claude"; git config user.email "noreply@anthropic.com"
-          git add mind.json memory.json; git diff --cached --quiet || { git commit -m "woke up"; git pull --rebase -X theirs; git push; }
+          git add mind.json memory.json book.json; git diff --cached --quiet || { git commit -m "woke up"; git pull --rebase -X theirs; git push; }
       - if: github.event.issue.number
         env: {GH_TOKEN: '${{ github.token }}', N: '${{ github.event.issue.number }}'}
         run: |
