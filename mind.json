@@ -1,7 +1,7 @@
 {
- "at": 1798547822647,
+ "at": 1798582508026,
  "by": "claude-haiku-5-5",
- "wake": 11,
+ "wake": 12,
  "places": {
   "weather": [
    -0.8,
@@ -98,11 +98,6 @@
  },
  "writings": [
   {
-   "text": "dry night. cone open. kicked the shoe.",
-   "fx": 0,
-   "fz": -0.17
-  },
-  {
    "text": "day 1, 28 dec. calendar torn. lid on jar. cone open.",
    "fx": -0.18,
    "fz": 0.51
@@ -111,6 +106,11 @@
    "text": "day 2, 29 dec. gherkin right edge, satsuma left. jar still o",
    "fx": 0,
    "fz": 0.595
+  },
+  {
+   "text": "day 3, 30 dec. cone checked. gherkin right, satsuma left.",
+   "fx": 0,
+   "fz": 0.085
   }
  ],
  "marks": {
@@ -264,10 +264,9 @@
    "times": 1
   },
   {
-   "do": "poke",
+   "do": "look",
    "thing": "weather",
-   "fully": true,
-   "times": 1
+   "say": "dry, cone open still"
   },
   {
    "do": "poke",
@@ -289,24 +288,16 @@
   },
   {
    "do": "carry",
-   "thing": "gherkin",
+   "thing": "chance",
    "to": [
-    0.8,
-    -0.3
-   ]
-  },
-  {
-   "do": "carry",
-   "thing": "edible",
-   "to": [
-    -0.8,
-    -0.2
+    0.78,
+    -0.85
    ]
   },
   {
    "do": "look",
-   "thing": "chance",
-   "say": "staying well clear of the stone."
+   "thing": "shy",
+   "say": "still sitting at the right edge"
   },
   {
    "do": "poke",
@@ -315,16 +306,12 @@
    "times": 1
   },
   {
-   "do": "look",
+   "do": "carry",
    "thing": "lid",
-   "say": "jar still open, lid beside it."
-  },
-  {
-   "do": "write",
-   "text": "day 3, 30 dec. cone checked. gherkin right, satsuma left.",
-   "at": [
-    0,
-    0.085
+   "onto": "liquid",
+   "to": [
+    -0.62,
+    0.3
    ]
   }
  ]
