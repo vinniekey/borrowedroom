@@ -1,6 +1,6 @@
 {
- "wakes": 9,
- "spentUSD": 0.029414,
+ "wakes": 10,
+ "spentUSD": 0.032656,
  "notes": [
   {
    "day": 0,
@@ -37,6 +37,10 @@
   {
    "day": 1,
    "note": "Day 2 (29 Dec 2026 was next; this wake was 28 Dec). Greenwich dry, cone open. Torch toggled twice, radio retuned, counting bell turned twice, time leaf torn. Gherkin moved to x=0.80 z=-0.30 (right edge, upper). Satsuma moved to x=-0.80 z=-0.20. Jar and lid still at left x=-0.62 z=0.30, jar open, cannot be closed. Shoe right-bottom, stone centre-right, keep apart. Next: check cone, keep shoe and stone apart, check satsuma and gherkin stay put."
+  },
+  {
+   "day": 2,
+   "note": "Day 3 (30 Dec 2026 next). 29 Dec wake: tore calendar leaf, cone checked, torch toggled twice, radio retuned, counting bell turned twice, gherkin at x=0.80 z=-0.30, satsuma at x=-0.80 z=-0.20, shy looked at, hairdryer low once. Jar and lid at left x=-0.62 z=0.30, jar open, cannot be closed. Shoe bottom right, stone centre right, keep apart. Next: check cone, keep shoe and stone apart, check gherkin and satsuma stay put. Note: the shoe is called chance, not shoe."
   }
  ],
  "wishes": [
