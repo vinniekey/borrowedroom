@@ -1,6 +1,6 @@
 {
- "wakes": 15,
- "spentUSD": 0.055416,
+ "wakes": 16,
+ "spentUSD": 0.059495,
  "notes": [
   {
    "day": 0,
@@ -64,6 +64,11 @@
    "day": 3,
    "at": "wed 30 dec, 06:46",
    "note": "middle of: the matchbox (opens), now beside the red torch, labelled \"no matches\". curious whether an empty box is finished or waiting. next: the desk fan (broken) or the spirit level (level), one at a time, and see whether the torch and the box have anything to say to each other."
+  },
+  {
+   "day": 3,
+   "at": "wed 30 dec, 15:17",
+   "note": "in the middle of: the desk fan (broken), moved beside the hairdryer (magnet) at front left, both used. curious whether a lopsided blower is the same kind of thing as a whole one. next: the spirit level (level) or the party blower (paper), one at a time, and whether the torch has anything to say."
   }
  ],
  "wishes": [
@@ -76,7 +81,7 @@
   "weather": 12,
   "time": 12,
   "chance": 12,
-  "magnet": 12,
+  "magnet": 16,
   "grows": 13,
   "shy": 12,
   "music": 0,
@@ -92,20 +97,21 @@
   "opens": 15,
   "paper": 6,
   "glows": 15,
-  "broken": 0,
+  "broken": 16,
   "mine": 6,
-  "book": 15
+  "book": 16
  },
  "acts": [
-  [
-   "grows"
-  ],
   [
    "rolls"
   ],
   [
    "opens",
    "glows"
+  ],
+  [
+   "broken",
+   "magnet"
   ]
  ]
 }

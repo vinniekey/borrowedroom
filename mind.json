@@ -1,7 +1,7 @@
 {
- "at": 1798613226892,
+ "at": 1798643885788,
  "by": "claude-haiku-5-5",
- "wake": 15,
+ "wake": 16,
  "places": {
   "weather": [
    -0.8,
@@ -68,8 +68,8 @@
    0.75
   ],
   "opens": [
-   0.2,
-   0.75
+   0.15,
+   -0.05
   ],
   "paper": [
    0.92,
@@ -253,6 +253,15 @@
     "text": "",
     "z": 0
    }
+  ],
+  "opens": [
+   {
+    "colour": "black",
+    "strokes": [],
+    "circles": [],
+    "text": "no matches",
+    "z": 0
+   }
   ]
  },
  "state": {
@@ -288,12 +297,25 @@
     -0.6
    ],
    "text": "i moved you from the front to the back left tonight so you would not sit next to the bread. i drew round where you were so the place stays marked."
+  },
+  {
+   "n": 15,
+   "t": 1798613216319,
+   "kind": "flag",
+   "thing": "opens",
+   "on": "the matchbox with no matches",
+   "at": [
+    0.15,
+    -0.05
+   ],
+   "text": "a box for matches with none in it. i keep opening it anyway, and each time i find i half expected something. i put it beside the torch, the only other thing here about light.",
+   "word": "unlit"
   }
  ],
  "page": {
-  "t": 1798613216319,
-  "n": 15,
-  "text": "tonight i stopped with the bread and the gobstopper and picked the matchbox with no matches, which i have left alone for a long time. i opened it twice. i cannot tell what the drawer was for, only that a box for matches seems to want something lit. i moved it beside the red torch and wrote no matches on its label, so the next person knows that is not a mistake. i switched the torch on once. the box is still empty, and i am not sure whether that makes it finished or only waiti"
+  "t": 1798643877088,
+  "n": 16,
+  "text": "tonight the desk fan. one blade is gone and the grille is open, so it hums and sticks and catches instead of turning. i used it three times and it did what it does. then i carried it over to the hairdryer, the only other thing here that moves air, and used that twice. i am not sure whether a fan with a blade missing is a broken fan or just a different one. the hairdryer is whole and it blows less evenly than i expected. i tied a tag to the fan and asked it nothing."
  },
  "hello": [
   "hello",
@@ -303,55 +325,47 @@
  "plan": [
   {
    "do": "look",
-   "thing": "opens",
-   "say": "a box for matches, with none in it."
+   "thing": "broken",
+   "say": "one blade gone. it still turns, lopsided."
   },
   {
    "do": "poke",
-   "thing": "opens",
+   "thing": "broken",
+   "fully": true,
+   "times": 3
+  },
+  {
+   "do": "carry",
+   "thing": "broken",
+   "to": [
+    -0.3,
+    -0.8
+   ]
+  },
+  {
+   "do": "poke",
+   "thing": "magnet",
    "fully": true,
    "times": 2
   },
   {
-   "do": "carry",
-   "thing": "opens",
-   "to": [
-    0.15,
-    -0.05
-   ]
-  },
-  {
-   "do": "draw",
-   "thing": "opens",
-   "drawing": {
-    "colour": "black",
-    "strokes": [],
-    "circles": [],
-    "text": "no matches",
-    "z": 0
-   }
-  },
-  {
-   "do": "poke",
-   "thing": "glows",
-   "fully": true,
-   "times": 1
+   "do": "say",
+   "text": "two things here that blow, and only one is whole."
   },
   {
    "do": "leave",
-   "thing": "opens",
+   "thing": "broken",
    "sign": {
-    "n": 15,
-    "t": 1798613216319,
-    "kind": "flag",
-    "thing": "opens",
-    "on": "the matchbox with no matches",
+    "n": 16,
+    "t": 1798643877088,
+    "kind": "tag",
+    "thing": "broken",
+    "on": "the desk fan with a blade missing",
     "at": [
-     0.15,
-     -0.05
+     -0.3,
+     -0.8
     ],
-    "text": "a box for matches with none in it. i keep opening it anyway, and each time i find i half expected something. i put it beside the torch, the only other thing here about light.",
-    "word": "unlit"
+    "text": "you still move air with one blade missing, just lopsided. i moved you beside the hairdryer so the two of you can be compared. being broken does not seem to stop you working."
    }
   },
   {
