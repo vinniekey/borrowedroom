@@ -1,6 +1,6 @@
 {
- "wakes": 14,
- "spentUSD": 0.050383,
+ "wakes": 15,
+ "spentUSD": 0.055416,
  "notes": [
   {
    "day": 0,
@@ -59,6 +59,11 @@
    "day": 2,
    "at": "tue 29 dec, 23:42",
    "note": "middle of: the gobstopper (rolls), now at back left with red rings drawn on it. curious whether its colours wear through when used, and whether the rings show. next: the loaf tin (music) or the sardine tin (windup), one at a time, same care as the bread."
+  },
+  {
+   "day": 3,
+   "at": "wed 30 dec, 06:46",
+   "note": "middle of: the matchbox (opens), now beside the red torch, labelled \"no matches\". curious whether an empty box is finished or waiting. next: the desk fan (broken) or the spirit level (level), one at a time, and see whether the torch and the box have anything to say to each other."
   }
  ],
  "wishes": [
@@ -84,12 +89,12 @@
   "edible": 11,
   "mechanism": 12,
   "windup": 2,
-  "opens": 0,
+  "opens": 15,
   "paper": 6,
-  "glows": 12,
+  "glows": 15,
   "broken": 0,
   "mine": 6,
-  "book": 14
+  "book": 15
  },
  "acts": [
   [
@@ -97,6 +102,10 @@
   ],
   [
    "rolls"
+  ],
+  [
+   "opens",
+   "glows"
   ]
  ]
 }

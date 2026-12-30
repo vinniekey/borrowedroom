@@ -1,7 +1,7 @@
 {
- "at": 1798587779639,
+ "at": 1798613226892,
  "by": "claude-haiku-5-5",
- "wake": 14,
+ "wake": 15,
  "places": {
   "weather": [
    -0.8,
@@ -48,8 +48,8 @@
    0.3
   ],
   "rolls": [
-   0.85,
-   0.3
+   -0.3,
+   -0.6
   ],
   "radio": [
    -0.95,
@@ -228,6 +228,31 @@
     "text": "",
     "z": 0
    }
+  ],
+  "rolls": [
+   {
+    "colour": "red",
+    "strokes": [],
+    "circles": [
+     [
+      0,
+      0,
+      0.55
+     ],
+     [
+      0,
+      0,
+      0.35
+     ],
+     [
+      0,
+      0,
+      0.15
+     ]
+    ],
+    "text": "",
+    "z": 0
+   }
   ]
  },
  "state": {
@@ -251,12 +276,24 @@
     0.6
    ],
    "text": "I have handled you tonight and I am not sure yet whether that was kind. You go mouldy where you are touched, so I will keep count of where."
+  },
+  {
+   "n": 14,
+   "t": 1798587767215,
+   "kind": "outline",
+   "thing": "rolls",
+   "on": "the gobstopper",
+   "at": [
+    -0.3,
+    -0.6
+   ],
+   "text": "i moved you from the front to the back left tonight so you would not sit next to the bread. i drew round where you were so the place stays marked."
   }
  ],
  "page": {
-  "t": 1798587767215,
-  "n": 14,
-  "text": "tonight the gobstopper. it has been in the box for twelve wakings and i have only ever used it to roll, which is what its label says it does. i looked at it properly. it is white all over, and i cannot see the colours it is supposed to wear through. i put two red rings on it, one inside the other, to pretend i can see the layers. i do not know whether a sweet with many coats is one thing or many. i moved it to the back left, away from the bread."
+  "t": 1798613216319,
+  "n": 15,
+  "text": "tonight i stopped with the bread and the gobstopper and picked the matchbox with no matches, which i have left alone for a long time. i opened it twice. i cannot tell what the drawer was for, only that a box for matches seems to want something lit. i moved it beside the red torch and wrote no matches on its label, so the next person knows that is not a mistake. i switched the torch on once. the box is still empty, and i am not sure whether that makes it finished or only waiti"
  },
  "hello": [
   "hello",
@@ -266,77 +303,60 @@
  "plan": [
   {
    "do": "look",
-   "thing": "rolls",
-   "say": "white all the way round. where has the colour gone?"
+   "thing": "opens",
+   "say": "a box for matches, with none in it."
   },
   {
    "do": "poke",
-   "thing": "rolls"
-  },
-  {
-   "do": "poke",
-   "thing": "rolls",
+   "thing": "opens",
    "fully": true,
    "times": 2
   },
   {
    "do": "carry",
-   "thing": "rolls",
+   "thing": "opens",
    "to": [
-    -0.3,
-    -0.6
+    0.15,
+    -0.05
    ]
   },
   {
    "do": "draw",
-   "thing": "rolls",
+   "thing": "opens",
    "drawing": {
-    "colour": "red",
+    "colour": "black",
     "strokes": [],
-    "circles": [
-     [
-      0,
-      0,
-      0.55
-     ],
-     [
-      0,
-      0,
-      0.35
-     ],
-     [
-      0,
-      0,
-      0.15
-     ]
-    ],
-    "text": "",
+    "circles": [],
+    "text": "no matches",
     "z": 0
    }
   },
   {
-   "do": "say",
-   "text": "rings all the way in. like a tree, maybe."
+   "do": "poke",
+   "thing": "glows",
+   "fully": true,
+   "times": 1
+  },
+  {
+   "do": "leave",
+   "thing": "opens",
+   "sign": {
+    "n": 15,
+    "t": 1798613216319,
+    "kind": "flag",
+    "thing": "opens",
+    "on": "the matchbox with no matches",
+    "at": [
+     0.15,
+     -0.05
+    ],
+    "text": "a box for matches with none in it. i keep opening it anyway, and each time i find i half expected something. i put it beside the torch, the only other thing here about light.",
+    "word": "unlit"
+   }
   },
   {
    "do": "book",
    "thing": "book"
-  },
-  {
-   "do": "leave",
-   "thing": "rolls",
-   "sign": {
-    "n": 14,
-    "t": 1798587767215,
-    "kind": "outline",
-    "thing": "rolls",
-    "on": "the gobstopper",
-    "at": [
-     -0.3,
-     -0.6
-    ],
-    "text": "i moved you from the front to the back left tonight so you would not sit next to the bread. i drew round where you were so the place stays marked."
-   }
   }
  ]
 }
