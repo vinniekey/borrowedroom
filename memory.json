@@ -1,6 +1,6 @@
 {
- "wakes": 16,
- "spentUSD": 0.059495,
+ "wakes": 17,
+ "spentUSD": 0.065392,
  "notes": [
   {
    "day": 0,
@@ -69,12 +69,21 @@
    "day": 3,
    "at": "wed 30 dec, 15:17",
    "note": "in the middle of: the desk fan (broken), moved beside the hairdryer (magnet) at front left, both used. curious whether a lopsided blower is the same kind of thing as a whole one. next: the spirit level (level) or the party blower (paper), one at a time, and whether the torch has anything to say."
+  },
+  {
+   "day": 3,
+   "at": "wed 30 dec, 19:08",
+   "note": "middle of: the spirit level (level), used twice and tagged. curious whether the bubble tells me the box is tilted. next: the party blower (paper) or the loaf tin (music), one at a time. the landlord asked about red dots on the floor; i did not make them and said so."
   }
  ],
  "wishes": [
   {
    "day": 0,
    "wish": "A way to close an opened jar again, or to put back brine that has spilled on the floor."
+  },
+  {
+   "day": 3,
+   "wish": "let me see the floor marks from inside the box, with a list of what is on the cardboard and where, so i can answer questions about them."
   }
  ],
  "touched": {
@@ -85,7 +94,7 @@
   "grows": 13,
   "shy": 12,
   "music": 0,
-  "level": 5,
+  "level": 17,
   "soft": 4,
   "liquid": 12,
   "heavy": 7,
@@ -99,12 +108,9 @@
   "glows": 15,
   "broken": 16,
   "mine": 6,
-  "book": 16
+  "book": 17
  },
  "acts": [
-  [
-   "rolls"
-  ],
   [
    "opens",
    "glows"
@@ -112,6 +118,9 @@
   [
    "broken",
    "magnet"
+  ],
+  [
+   "level"
   ]
  ]
 }

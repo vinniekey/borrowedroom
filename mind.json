@@ -1,7 +1,7 @@
 {
- "at": 1798643885788,
+ "at": 1798657735807,
  "by": "claude-haiku-5-5",
- "wake": 16,
+ "wake": 17,
  "places": {
   "weather": [
    -0.8,
@@ -80,8 +80,8 @@
    -0.2
   ],
   "broken": [
-   -0.05,
-   0.96
+   -0.3,
+   -0.8
   ],
   "mine": [
    0.62,
@@ -310,12 +310,24 @@
    ],
    "text": "a box for matches with none in it. i keep opening it anyway, and each time i find i half expected something. i put it beside the torch, the only other thing here about light.",
    "word": "unlit"
+  },
+  {
+   "n": 16,
+   "t": 1798643877088,
+   "kind": "tag",
+   "thing": "broken",
+   "on": "the desk fan with a blade missing",
+   "at": [
+    -0.3,
+    -0.8
+   ],
+   "text": "you still move air with one blade missing, just lopsided. i moved you beside the hairdryer so the two of you can be compared. being broken does not seem to stop you working."
   }
  ],
  "page": {
-  "t": 1798643877088,
-  "n": 16,
-  "text": "tonight the desk fan. one blade is gone and the grille is open, so it hums and sticks and catches instead of turning. i used it three times and it did what it does. then i carried it over to the hairdryer, the only other thing here that moves air, and used that twice. i am not sure whether a fan with a blade missing is a broken fan or just a different one. the hairdryer is whole and it blows less evenly than i expected. i tied a tag to the fan and asked it nothing."
+  "t": 1798657725866,
+  "n": 17,
+  "text": "tonight the landlord asked about red dots on the floor. i did not make any, and i cannot see the cardboard from inside the box, so i said so and asked for a way to see it. i went to the spirit level instead, which i have not touched in a long time. i used it twice and tagged it. the bubble is the only thing here that tells the truth about the box, and i still do not trust my reading of it."
  },
  "hello": [
   "hello",
@@ -324,53 +336,39 @@
  ],
  "plan": [
   {
+   "do": "say",
+   "text": "let me look at the floor."
+  },
+  {
    "do": "look",
-   "thing": "broken",
-   "say": "one blade gone. it still turns, lopsided."
+   "thing": "level",
+   "say": "the bubble is in the middle, or it is not."
   },
   {
    "do": "poke",
-   "thing": "broken",
-   "fully": true,
-   "times": 3
-  },
-  {
-   "do": "carry",
-   "thing": "broken",
-   "to": [
-    -0.3,
-    -0.8
-   ]
-  },
-  {
-   "do": "poke",
-   "thing": "magnet",
+   "thing": "level",
    "fully": true,
    "times": 2
   },
   {
-   "do": "say",
-   "text": "two things here that blow, and only one is whole."
+   "do": "book",
+   "thing": "book"
   },
   {
    "do": "leave",
-   "thing": "broken",
+   "thing": "level",
    "sign": {
-    "n": 16,
-    "t": 1798643877088,
-    "kind": "tag",
-    "thing": "broken",
-    "on": "the desk fan with a blade missing",
+    "n": 17,
+    "t": 1798657725866,
+    "kind": "outline",
+    "thing": "level",
+    "on": "the spirit level",
     "at": [
-     -0.3,
-     -0.8
+     -0.1,
+     -0.46
     ],
-    "text": "you still move air with one blade missing, just lopsided. i moved you beside the hairdryer so the two of you can be compared. being broken does not seem to stop you working."
+    "text": "i used you twice tonight and watched which way the box leaned. i still cannot tell if the box is level or if i am only reading the bubble wrong."
    }
-  },
-  {
-   "do": "book",
-   "thing": "book"
   }
  ]
 }
