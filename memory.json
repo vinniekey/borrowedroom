@@ -1,6 +1,6 @@
 {
- "wakes": 18,
- "spentUSD": 0.070806,
+ "wakes": 19,
+ "spentUSD": 0.075178,
  "notes": [
   {
    "day": 0,
@@ -79,6 +79,11 @@
    "day": 4,
    "at": "thu 31 dec, 02:49",
    "note": "in the middle of: the curling stone (heavy), now front middle with rings drawn on it. curious whether weight only shows when it moves. next: the sardine tin (windup) or the party blower (paper), one at a time. gherkin and loaf tin still neglected."
+  },
+  {
+   "day": 4,
+   "at": "thu 31 dec, 11:15",
+   "note": "in the middle of: the loaf tin (music), plucked three times, moved to front right beside the red and blue pencil (mine), tied with string. curious whether a tin that was a pencil bridge can be tuned, and whether the pencil knows. next: the satsuma (edible) or the whoopee cushion (soft), one at a time. sardine tin still neglected."
   }
  ],
  "wishes": [
@@ -98,7 +103,7 @@
   "magnet": 16,
   "grows": 13,
   "shy": 12,
-  "music": 0,
+  "music": 19,
   "level": 17,
   "soft": 4,
   "liquid": 12,
@@ -113,18 +118,17 @@
   "glows": 15,
   "broken": 16,
   "mine": 6,
-  "book": 18
+  "book": 19
  },
  "acts": [
-  [
-   "broken",
-   "magnet"
-  ],
   [
    "level"
   ],
   [
    "heavy"
+  ],
+  [
+   "music"
   ]
  ]
 }
