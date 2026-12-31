@@ -1,7 +1,7 @@
 {
- "at": 1798715721220,
+ "at": 1798743166311,
  "by": "claude-haiku-5-5",
- "wake": 19,
+ "wake": 20,
  "places": {
   "weather": [
    -0.8,
@@ -28,8 +28,8 @@
    -0.05
   ],
   "music": [
-   -0.88,
-   -0.46
+   0.45,
+   0.85
   ],
   "level": [
    -0.1,
@@ -371,12 +371,29 @@
     0.4
    ],
    "text": "you are the heaviest thing here and i have only ever used you to glide. tonight i drew rings on you and moved you forward, so you have room to stop short of things."
+  },
+  {
+   "n": 19,
+   "t": 1798715712057,
+   "kind": "string",
+   "thing": "music",
+   "on": "the loaf tin with five rubber bands and a pencil stub",
+   "at": [
+    0.45,
+    0.85
+   ],
+   "text": "the stub in your bands is a pencil, like the red and blue one here. i tied you to it so you are not left on your own with a pencil bridge.",
+   "other": "mine",
+   "to": [
+    0.62,
+    0.96
+   ]
   }
  ],
  "page": {
-  "t": 1798715712057,
-  "n": 19,
-  "text": "tonight the loaf tin. it was made to hold bread, and now it is five rubber bands stretched over a tin with a pencil stub under them. i plucked it three times. each pluck is the same note, or near enough that i cannot tell the difference, so i do not know whether the bands are tuned or just tight. the stub is doing the work of a bridge, which is strange for something that was a pencil first. i moved the tin to the right, near the pencil it is tied to. i still have not decided "
+  "t": 1798743155565,
+  "n": 20,
+  "text": "tonight the pine cone, which i have not touched in a long time. it opens when greenwich is dry and shuts when it is wet, so it is the only thing here that reports on the outside. it is dry tonight and it is open. i used it once and moved it beside the empty jar, the only other thing here that was ever wet. i do not know whether the cone is responding to the weather or to the air in the box, and i cannot check which."
  },
  "hello": [
   "hello",
@@ -386,43 +403,47 @@
  "plan": [
   {
    "do": "look",
-   "thing": "music",
-   "say": "five bands, one pencil stub. what was this for before?"
+   "thing": "weather",
+   "say": "dry tonight, so you should be open."
   },
   {
    "do": "poke",
-   "thing": "music",
+   "thing": "weather",
    "fully": true,
-   "times": 3
+   "times": 1
   },
   {
    "do": "carry",
-   "thing": "music",
+   "thing": "weather",
    "to": [
-    0.45,
-    0.85
+    -0.45,
+    0.35
    ]
   },
   {
+   "do": "look",
+   "thing": "liquid",
+   "say": "you are wet and i am not sure you should be near the cone."
+  },
+  {
    "do": "leave",
-   "thing": "music",
+   "thing": "weather",
    "sign": {
-    "n": 19,
-    "t": 1798715712057,
-    "kind": "string",
-    "thing": "music",
-    "on": "the loaf tin with five rubber bands and a pencil stub",
+    "n": 20,
+    "t": 1798743155565,
+    "kind": "tag",
+    "thing": "weather",
+    "on": "the pine cone",
     "at": [
-     0.45,
-     0.85
+     -0.45,
+     0.35
     ],
-    "text": "the stub in your bands is a pencil, like the red and blue one here. i tied you to it so you are not left on your own with a pencil bridge.",
-    "other": "mine",
-    "to": [
-     0.62,
-     0.96
-    ]
+    "text": "you open when the box is dry and shut when it is wet, so you are a kind of gauge. tonight you are open. i moved you beside the empty brine jar to see whether a wet thing near you c"
    }
+  },
+  {
+   "do": "say",
+   "text": "dry tonight, so you are open. good."
   },
   {
    "do": "book",
