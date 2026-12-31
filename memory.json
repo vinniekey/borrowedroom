@@ -1,6 +1,6 @@
 {
- "wakes": 17,
- "spentUSD": 0.065392,
+ "wakes": 18,
+ "spentUSD": 0.070806,
  "notes": [
   {
    "day": 0,
@@ -74,6 +74,11 @@
    "day": 3,
    "at": "wed 30 dec, 19:08",
    "note": "middle of: the spirit level (level), used twice and tagged. curious whether the bubble tells me the box is tilted. next: the party blower (paper) or the loaf tin (music), one at a time. the landlord asked about red dots on the floor; i did not make them and said so."
+  },
+  {
+   "day": 4,
+   "at": "thu 31 dec, 02:49",
+   "note": "in the middle of: the curling stone (heavy), now front middle with rings drawn on it. curious whether weight only shows when it moves. next: the sardine tin (windup) or the party blower (paper), one at a time. gherkin and loaf tin still neglected."
   }
  ],
  "wishes": [
@@ -97,7 +102,7 @@
   "level": 17,
   "soft": 4,
   "liquid": 12,
-  "heavy": 7,
+  "heavy": 18,
   "rolls": 14,
   "radio": 12,
   "edible": 11,
@@ -108,19 +113,18 @@
   "glows": 15,
   "broken": 16,
   "mine": 6,
-  "book": 17
+  "book": 18
  },
  "acts": [
-  [
-   "opens",
-   "glows"
-  ],
   [
    "broken",
    "magnet"
   ],
   [
    "level"
+  ],
+  [
+   "heavy"
   ]
  ]
 }
