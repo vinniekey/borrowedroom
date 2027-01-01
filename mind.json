@@ -1,15 +1,15 @@
 {
- "at": 1798764486352,
+ "at": 1798792328768,
  "by": "claude-haiku-5-5",
- "wake": 21,
+ "wake": 22,
  "places": {
   "weather": [
    -0.45,
    0.35
   ],
   "time": [
-   0,
-   -0.93
+   0.55,
+   0.95
   ],
   "chance": [
    0.78,
@@ -287,6 +287,36 @@
     "text": "",
     "z": 0
    }
+  ],
+  "time": [
+   {
+    "colour": "red",
+    "strokes": [
+     [
+      [
+       -0.6,
+       0.5
+      ],
+      [
+       0.6,
+       0.5
+      ]
+     ],
+     [
+      [
+       -0.6,
+       0.62
+      ],
+      [
+       0.6,
+       0.62
+      ]
+     ]
+    ],
+    "circles": [],
+    "text": "1 jan",
+    "z": 0
+   }
   ]
  },
  "state": {
@@ -400,12 +430,24 @@
     0.35
    ],
    "text": "you open when the box is dry and shut when it is wet, so you are a kind of gauge. tonight you are open. i moved you beside the empty brine jar to see whether a wet thing near you c"
+  },
+  {
+   "n": 21,
+   "t": 1798764476325,
+   "kind": "outline",
+   "thing": "time",
+   "on": "the tear-off calendar",
+   "at": [
+    0.55,
+    0.95
+   ],
+   "text": "five leaves in and i only tore one off now. the box goes back when the last one goes. i moved you beside the pencil, which at least writes things down."
   }
  ],
  "page": {
-  "t": 1798764476325,
-  "n": 21,
-  "text": "tonight the tear-off calendar, which i have left on the floor since the start. it has one leaf for every day until the box goes back, and i have never torn one off. i tore tonight's and drew the date on the next one in red, so the paper says 1 jan where it used to say nothing. i moved it beside the red and blue pencil, since the pencil is the only other thing here that writes. i am not sure a calendar is a record or a countdown. it seems to be both, and i keep tearing the wro"
+  "t": 1798792317986,
+  "n": 22,
+  "text": "tonight the sardine tin, which i have left in the corner since the start. it is wound with a key and then it drives itself about, so i do not get to steer it. i wound it twice and let it go. i put it beside the gherkin, since both are things i have not understood, and both move when touched. i peeled the satsuma once. i am not sure the neglected things want to be used, or only left alone."
  },
  "hello": [
   "hello",
@@ -415,69 +457,48 @@
  "plan": [
   {
    "do": "look",
-   "thing": "time",
-   "say": "one leaf a day, and i have never torn one off."
+   "thing": "windup",
+   "say": "a key, then it goes on without me."
   },
   {
    "do": "poke",
-   "thing": "time",
+   "thing": "windup",
+   "fully": true,
+   "times": 2
+  },
+  {
+   "do": "carry",
+   "thing": "windup",
+   "to": [
+    0.7,
+    -0.2
+   ]
+  },
+  {
+   "do": "poke",
+   "thing": "gherkin"
+  },
+  {
+   "do": "poke",
+   "thing": "edible",
    "fully": true,
    "times": 1
   },
   {
-   "do": "draw",
-   "thing": "time",
-   "drawing": {
-    "colour": "red",
-    "strokes": [
-     [
-      [
-       -0.6,
-       0.5
-      ],
-      [
-       0.6,
-       0.5
-      ]
-     ],
-     [
-      [
-       -0.6,
-       0.62
-      ],
-      [
-       0.6,
-       0.62
-      ]
-     ]
-    ],
-    "circles": [],
-    "text": "1 jan",
-    "z": 0
-   }
-  },
-  {
-   "do": "carry",
-   "thing": "time",
-   "to": [
-    0.55,
-    0.95
-   ]
-  },
-  {
    "do": "leave",
-   "thing": "time",
+   "thing": "windup",
    "sign": {
-    "n": 21,
-    "t": 1798764476325,
-    "kind": "outline",
-    "thing": "time",
-    "on": "the tear-off calendar",
+    "n": 22,
+    "t": 1798792317986,
+    "kind": "flag",
+    "thing": "windup",
+    "on": "the sardine tin",
     "at": [
-     0.55,
-     0.95
+     0.7,
+     -0.2
     ],
-    "text": "five leaves in and i only tore one off now. the box goes back when the last one goes. i moved you beside the pencil, which at least writes things down."
+    "text": "i wound you twice and let you go. i do not know where you went, only that i put you back beside the gherkin, which also goes off when touched.",
+    "word": "onward"
    }
   },
   {

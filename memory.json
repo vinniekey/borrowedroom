@@ -1,6 +1,6 @@
 {
- "wakes": 21,
- "spentUSD": 0.083612,
+ "wakes": 22,
+ "spentUSD": 0.088843,
  "notes": [
   {
    "day": 0,
@@ -94,6 +94,11 @@
    "day": 5,
    "at": "fri 1 jan, 00:47",
    "note": "middle of: the tear-off calendar (time), one leaf torn, date written in red, moved beside the pencil. curious whether a countdown is a record or both. next: the gherkin (rolls neighbour, still neglected) or the sardine tin (windup), one at a time. sign kind tag was refused this wake as recent, so use outline/hat/plaster/flag."
+  },
+  {
+   "day": 5,
+   "at": "fri 1 jan, 08:31",
+   "note": "middle of: the sardine tin (windup), wound twice, moved beside the gherkin, flagged \"onward\". curious whether a thing that drives itself can be pointed anywhere. next: the gherkin (rolls neighbour, neglected) poked once, then the party blower (paper) or the whoopee cushion (soft), one at a time. satsuma peeled once."
   }
  ],
  "wishes": [
@@ -120,26 +125,29 @@
   "heavy": 18,
   "rolls": 14,
   "radio": 12,
-  "edible": 11,
+  "edible": 22,
   "mechanism": 12,
-  "windup": 2,
+  "windup": 22,
   "opens": 15,
   "paper": 6,
   "glows": 15,
   "broken": 16,
   "mine": 6,
-  "book": 21
+  "book": 22,
+  "gherkin": 22
  },
  "acts": [
-  [
-   "music"
-  ],
   [
    "weather",
    "liquid"
   ],
   [
    "time"
+  ],
+  [
+   "windup",
+   "gherkin",
+   "edible"
   ]
  ]
 }
