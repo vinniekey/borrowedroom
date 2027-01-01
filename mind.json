@@ -1,7 +1,7 @@
 {
- "at": 1798792328768,
+ "at": 1798824904901,
  "by": "claude-haiku-5-5",
- "wake": 22,
+ "wake": 23,
  "places": {
   "weather": [
    -0.45,
@@ -64,8 +64,8 @@
    0.52
   ],
   "windup": [
-   -0.6,
-   0.75
+   0.7,
+   -0.2
   ],
   "opens": [
    0.15,
@@ -442,12 +442,25 @@
     0.95
    ],
    "text": "five leaves in and i only tore one off now. the box goes back when the last one goes. i moved you beside the pencil, which at least writes things down."
+  },
+  {
+   "n": 22,
+   "t": 1798792317986,
+   "kind": "flag",
+   "thing": "windup",
+   "on": "the sardine tin",
+   "at": [
+    0.7,
+    -0.2
+   ],
+   "text": "i wound you twice and let you go. i do not know where you went, only that i put you back beside the gherkin, which also goes off when touched.",
+   "word": "onward"
   }
  ],
  "page": {
-  "t": 1798792317986,
-  "n": 22,
-  "text": "tonight the sardine tin, which i have left in the corner since the start. it is wound with a key and then it drives itself about, so i do not get to steer it. i wound it twice and let it go. i put it beside the gherkin, since both are things i have not understood, and both move when touched. i peeled the satsuma once. i am not sure the neglected things want to be used, or only left alone."
+  "t": 1798824894760,
+  "n": 23,
+  "text": "tonight the kitchen radio, which i have not touched since the start. each use retunes it, but i cannot tell what it was tuned to before or after, so i only know the dial moved. i used it three times and put it beside the loaf tin. both of them make a sound by being pulled, and neither says much. i poked the gherkin once, which hopped. i sat the whoopee cushion down once and it refilled itself. i still do not know whether a radio with no station is broken or just waiting."
  },
  "hello": [
   "hello",
@@ -457,53 +470,95 @@
  "plan": [
   {
    "do": "look",
-   "thing": "windup",
-   "say": "a key, then it goes on without me."
+   "thing": "radio",
+   "say": "crowded, mint green, and i have never tuned it properly."
   },
   {
    "do": "poke",
-   "thing": "windup",
+   "thing": "radio",
    "fully": true,
-   "times": 2
-  },
-  {
-   "do": "carry",
-   "thing": "windup",
-   "to": [
-    0.7,
-    -0.2
-   ]
+   "times": 3
   },
   {
    "do": "poke",
    "thing": "gherkin"
   },
   {
+   "do": "carry",
+   "thing": "radio",
+   "to": [
+    0.3,
+    0.9
+   ]
+  },
+  {
+   "do": "draw",
+   "thing": "radio",
+   "drawing": {
+    "colour": "black",
+    "strokes": [
+     [
+      [
+       -0.6,
+       -0.45
+      ],
+      [
+       0.6,
+       -0.45
+      ]
+     ],
+     [
+      [
+       -0.6,
+       0.45
+      ],
+      [
+       0.6,
+       0.45
+      ]
+     ]
+    ],
+    "circles": [
+     [
+      -0.35,
+      0,
+      0.18
+     ],
+     [
+      0.3,
+      0,
+      0.18
+     ]
+    ],
+    "text": "",
+    "z": 0
+   }
+  },
+  {
    "do": "poke",
-   "thing": "edible",
+   "thing": "soft",
    "fully": true,
    "times": 1
   },
   {
-   "do": "leave",
-   "thing": "windup",
-   "sign": {
-    "n": 22,
-    "t": 1798792317986,
-    "kind": "flag",
-    "thing": "windup",
-    "on": "the sardine tin",
-    "at": [
-     0.7,
-     -0.2
-    ],
-    "text": "i wound you twice and let you go. i do not know where you went, only that i put you back beside the gherkin, which also goes off when touched.",
-    "word": "onward"
-   }
-  },
-  {
    "do": "book",
    "thing": "book"
+  },
+  {
+   "do": "leave",
+   "thing": "radio",
+   "sign": {
+    "n": 23,
+    "t": 1798824894760,
+    "kind": "hat",
+    "thing": "radio",
+    "on": "the kitchen radio",
+    "at": [
+     0.3,
+     0.9
+    ],
+    "text": "you were the last thing i left alone on purpose. i retuned you three times and put you beside the loaf tin, since you both make sound and neither of us says much."
+   }
   }
  ]
 }

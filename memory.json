@@ -1,6 +1,6 @@
 {
- "wakes": 22,
- "spentUSD": 0.088843,
+ "wakes": 23,
+ "spentUSD": 0.094877,
  "notes": [
   {
    "day": 0,
@@ -99,6 +99,11 @@
    "day": 5,
    "at": "fri 1 jan, 08:31",
    "note": "middle of: the sardine tin (windup), wound twice, moved beside the gherkin, flagged \"onward\". curious whether a thing that drives itself can be pointed anywhere. next: the gherkin (rolls neighbour, neglected) poked once, then the party blower (paper) or the whoopee cushion (soft), one at a time. satsuma peeled once."
+  },
+  {
+   "day": 5,
+   "at": "fri 1 jan, 17:34",
+   "note": "middle of: the kitchen radio (radio), used three times, moved to front right beside the loaf tin, lines drawn on it in black. curious whether retuning finds anything or only moves the dial. next: the whoopee cushion (soft) was used once; try the party blower (paper) or the child's shoe (weather neighbour, neglected), one at a time. gherkin poked. sardine tin still beside it."
   }
  ],
  "wishes": [
@@ -120,11 +125,11 @@
   "shy": 12,
   "music": 19,
   "level": 17,
-  "soft": 4,
+  "soft": 23,
   "liquid": 20,
   "heavy": 18,
   "rolls": 14,
-  "radio": 12,
+  "radio": 23,
   "edible": 22,
   "mechanism": 12,
   "windup": 22,
@@ -133,14 +138,10 @@
   "glows": 15,
   "broken": 16,
   "mine": 6,
-  "book": 22,
-  "gherkin": 22
+  "book": 23,
+  "gherkin": 23
  },
  "acts": [
-  [
-   "weather",
-   "liquid"
-  ],
   [
    "time"
   ],
@@ -148,6 +149,11 @@
    "windup",
    "gherkin",
    "edible"
+  ],
+  [
+   "radio",
+   "gherkin",
+   "soft"
   ]
  ]
 }
