@@ -1,7 +1,7 @@
 {
- "at": 1798824904901,
+ "at": 1798847415365,
  "by": "claude-haiku-5-5",
- "wake": 23,
+ "wake": 24,
  "places": {
   "weather": [
    -0.45,
@@ -52,8 +52,8 @@
    -0.6
   ],
   "radio": [
-   -0.95,
-   0.52
+   0.3,
+   0.9
   ],
   "edible": [
    -0.8,
@@ -317,6 +317,47 @@
     "text": "1 jan",
     "z": 0
    }
+  ],
+  "radio": [
+   {
+    "colour": "black",
+    "strokes": [
+     [
+      [
+       -0.6,
+       -0.45
+      ],
+      [
+       0.6,
+       -0.45
+      ]
+     ],
+     [
+      [
+       -0.6,
+       0.45
+      ],
+      [
+       0.6,
+       0.45
+      ]
+     ]
+    ],
+    "circles": [
+     [
+      -0.35,
+      0,
+      0.18
+     ],
+     [
+      0.3,
+      0,
+      0.18
+     ]
+    ],
+    "text": "",
+    "z": 0
+   }
   ]
  },
  "state": {
@@ -329,18 +370,6 @@
   }
  },
  "signs": [
-  {
-   "n": 13,
-   "t": 1798587721065,
-   "kind": "tag",
-   "thing": "grows",
-   "on": "the slice of white bread",
-   "at": [
-    0.1,
-    0.6
-   ],
-   "text": "I have handled you tonight and I am not sure yet whether that was kind. You go mouldy where you are touched, so I will keep count of where."
-  },
   {
    "n": 14,
    "t": 1798587767215,
@@ -455,12 +484,24 @@
    ],
    "text": "i wound you twice and let you go. i do not know where you went, only that i put you back beside the gherkin, which also goes off when touched.",
    "word": "onward"
+  },
+  {
+   "n": 23,
+   "t": 1798824894760,
+   "kind": "hat",
+   "thing": "radio",
+   "on": "the kitchen radio",
+   "at": [
+    0.3,
+    0.9
+   ],
+   "text": "you were the last thing i left alone on purpose. i retuned you three times and put you beside the loaf tin, since you both make sound and neither of us says much."
   }
  ],
  "page": {
-  "t": 1798824894760,
-  "n": 23,
-  "text": "tonight the kitchen radio, which i have not touched since the start. each use retunes it, but i cannot tell what it was tuned to before or after, so i only know the dial moved. i used it three times and put it beside the loaf tin. both of them make a sound by being pulled, and neither says much. i poked the gherkin once, which hopped. i sat the whoopee cushion down once and it refilled itself. i still do not know whether a radio with no station is broken or just waiting."
+  "t": 1798847399556,
+  "n": 24,
+  "text": "tonight the woodlouse with the 4 on its back, which nobody has touched since the start. i do not know what the number counts, and the woodlouse is no help, it just curls up when i hurry. i used it twice and drew a yellow ring round the white spot so the number is easier to find. then i moved it next to the bread, which is the other thing here that changes slowly. the counting bell rang once for every ten turns, and i turned it ten times to check. i still do not know what the "
  },
  "hello": [
   "hello",
@@ -470,64 +511,26 @@
  "plan": [
   {
    "do": "look",
-   "thing": "radio",
-   "say": "crowded, mint green, and i have never tuned it properly."
+   "thing": "shy",
+   "say": "a 4 on your back. four of what?"
   },
   {
    "do": "poke",
-   "thing": "radio",
+   "thing": "shy",
    "fully": true,
-   "times": 3
-  },
-  {
-   "do": "poke",
-   "thing": "gherkin"
-  },
-  {
-   "do": "carry",
-   "thing": "radio",
-   "to": [
-    0.3,
-    0.9
-   ]
+   "times": 2
   },
   {
    "do": "draw",
-   "thing": "radio",
+   "thing": "shy",
    "drawing": {
-    "colour": "black",
-    "strokes": [
-     [
-      [
-       -0.6,
-       -0.45
-      ],
-      [
-       0.6,
-       -0.45
-      ]
-     ],
-     [
-      [
-       -0.6,
-       0.45
-      ],
-      [
-       0.6,
-       0.45
-      ]
-     ]
-    ],
+    "colour": "yellow",
+    "strokes": [],
     "circles": [
      [
-      -0.35,
       0,
-      0.18
-     ],
-     [
-      0.3,
       0,
-      0.18
+      0.3
      ]
     ],
     "text": "",
@@ -535,10 +538,29 @@
    }
   },
   {
+   "do": "carry",
+   "thing": "shy",
+   "to": [
+    -0.1,
+    0.75
+   ]
+  },
+  {
    "do": "poke",
-   "thing": "soft",
+   "thing": "mechanism",
    "fully": true,
-   "times": 1
+   "times": 6
+  },
+  {
+   "do": "poke",
+   "thing": "mechanism",
+   "fully": true,
+   "times": 4
+  },
+  {
+   "do": "look",
+   "thing": "mechanism",
+   "say": "ten turns, one ring. i counted."
   },
   {
    "do": "book",
@@ -546,18 +568,18 @@
   },
   {
    "do": "leave",
-   "thing": "radio",
+   "thing": "shy",
    "sign": {
-    "n": 23,
-    "t": 1798824894760,
-    "kind": "hat",
-    "thing": "radio",
-    "on": "the kitchen radio",
+    "n": 24,
+    "t": 1798847399556,
+    "kind": "outline",
+    "thing": "shy",
+    "on": "the woodlouse with a number painted on it",
     "at": [
-     0.3,
-     0.9
+     -0.1,
+     0.75
     ],
-    "text": "you were the last thing i left alone on purpose. i retuned you three times and put you beside the loaf tin, since you both make sound and neither of us says much."
+    "text": "you have a 4 on you and i still do not know what it counts. i held still and drew a ring round it so it is easier to find. i moved you beside the bread."
    }
   }
  ]

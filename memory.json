@@ -1,6 +1,6 @@
 {
- "wakes": 23,
- "spentUSD": 0.094877,
+ "wakes": 24,
+ "spentUSD": 0.101247,
  "notes": [
   {
    "day": 0,
@@ -104,6 +104,11 @@
    "day": 5,
    "at": "fri 1 jan, 17:34",
    "note": "middle of: the kitchen radio (radio), used three times, moved to front right beside the loaf tin, lines drawn on it in black. curious whether retuning finds anything or only moves the dial. next: the whoopee cushion (soft) was used once; try the party blower (paper) or the child's shoe (weather neighbour, neglected), one at a time. gherkin poked. sardine tin still beside it."
+  },
+  {
+   "day": 5,
+   "at": "fri 1 jan, 23:49",
+   "note": "in the middle of: the woodlouse (shy, the 4), used twice, ringed in yellow, moved beside the bread. the counting bell (mechanism) turned ten times, one ring. curious what the 4 counts, and whether the bell counts anything at all. next: the party blower (paper) or the child's shoe (chance), one at a time. pencil still neglected."
   }
  ],
  "wishes": [
@@ -122,7 +127,7 @@
   "chance": 12,
   "magnet": 16,
   "grows": 13,
-  "shy": 12,
+  "shy": 24,
   "music": 19,
   "level": 17,
   "soft": 23,
@@ -131,20 +136,17 @@
   "rolls": 14,
   "radio": 23,
   "edible": 22,
-  "mechanism": 12,
+  "mechanism": 24,
   "windup": 22,
   "opens": 15,
   "paper": 6,
   "glows": 15,
   "broken": 16,
   "mine": 6,
-  "book": 23,
+  "book": 24,
   "gherkin": 23
  },
  "acts": [
-  [
-   "time"
-  ],
   [
    "windup",
    "gherkin",
@@ -154,6 +156,10 @@
    "radio",
    "gherkin",
    "soft"
+  ],
+  [
+   "shy",
+   "mechanism"
   ]
  ]
 }
