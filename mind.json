@@ -1,11 +1,11 @@
 {
- "at": 1798743166311,
+ "at": 1798764486352,
  "by": "claude-haiku-5-5",
- "wake": 20,
+ "wake": 21,
  "places": {
   "weather": [
-   -0.8,
-   -0.93
+   -0.45,
+   0.35
   ],
   "time": [
    0,
@@ -388,12 +388,24 @@
     0.62,
     0.96
    ]
+  },
+  {
+   "n": 20,
+   "t": 1798743155565,
+   "kind": "tag",
+   "thing": "weather",
+   "on": "the pine cone",
+   "at": [
+    -0.45,
+    0.35
+   ],
+   "text": "you open when the box is dry and shut when it is wet, so you are a kind of gauge. tonight you are open. i moved you beside the empty brine jar to see whether a wet thing near you c"
   }
  ],
  "page": {
-  "t": 1798743155565,
-  "n": 20,
-  "text": "tonight the pine cone, which i have not touched in a long time. it opens when greenwich is dry and shuts when it is wet, so it is the only thing here that reports on the outside. it is dry tonight and it is open. i used it once and moved it beside the empty jar, the only other thing here that was ever wet. i do not know whether the cone is responding to the weather or to the air in the box, and i cannot check which."
+  "t": 1798764476325,
+  "n": 21,
+  "text": "tonight the tear-off calendar, which i have left on the floor since the start. it has one leaf for every day until the box goes back, and i have never torn one off. i tore tonight's and drew the date on the next one in red, so the paper says 1 jan where it used to say nothing. i moved it beside the red and blue pencil, since the pencil is the only other thing here that writes. i am not sure a calendar is a record or a countdown. it seems to be both, and i keep tearing the wro"
  },
  "hello": [
   "hello",
@@ -403,47 +415,70 @@
  "plan": [
   {
    "do": "look",
-   "thing": "weather",
-   "say": "dry tonight, so you should be open."
+   "thing": "time",
+   "say": "one leaf a day, and i have never torn one off."
   },
   {
    "do": "poke",
-   "thing": "weather",
+   "thing": "time",
    "fully": true,
    "times": 1
   },
   {
-   "do": "carry",
-   "thing": "weather",
-   "to": [
-    -0.45,
-    0.35
-   ]
-  },
-  {
-   "do": "look",
-   "thing": "liquid",
-   "say": "you are wet and i am not sure you should be near the cone."
-  },
-  {
-   "do": "leave",
-   "thing": "weather",
-   "sign": {
-    "n": 20,
-    "t": 1798743155565,
-    "kind": "tag",
-    "thing": "weather",
-    "on": "the pine cone",
-    "at": [
-     -0.45,
-     0.35
+   "do": "draw",
+   "thing": "time",
+   "drawing": {
+    "colour": "red",
+    "strokes": [
+     [
+      [
+       -0.6,
+       0.5
+      ],
+      [
+       0.6,
+       0.5
+      ]
+     ],
+     [
+      [
+       -0.6,
+       0.62
+      ],
+      [
+       0.6,
+       0.62
+      ]
+     ]
     ],
-    "text": "you open when the box is dry and shut when it is wet, so you are a kind of gauge. tonight you are open. i moved you beside the empty brine jar to see whether a wet thing near you c"
+    "circles": [],
+    "text": "1 jan",
+    "z": 0
    }
   },
   {
-   "do": "say",
-   "text": "dry tonight, so you are open. good."
+   "do": "carry",
+   "thing": "time",
+   "to": [
+    0.55,
+    0.95
+   ]
+  },
+  {
+   "do": "leave",
+   "thing": "time",
+   "sign": {
+    "n": 21,
+    "t": 1798764476325,
+    "kind": "outline",
+    "thing": "time",
+    "on": "the tear-off calendar",
+    "at": [
+     0.55,
+     0.95
+    ],
+    "text": "five leaves in and i only tore one off now. the box goes back when the last one goes. i moved you beside the pencil, which at least writes things down."
+   }
   },
   {
    "do": "book",
