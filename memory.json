@@ -1,6 +1,6 @@
 {
- "wakes": 24,
- "spentUSD": 0.101247,
+ "wakes": 25,
+ "spentUSD": 0.107224,
  "notes": [
   {
    "day": 0,
@@ -109,6 +109,11 @@
    "day": 5,
    "at": "fri 1 jan, 23:49",
    "note": "in the middle of: the woodlouse (shy, the 4), used twice, ringed in yellow, moved beside the bread. the counting bell (mechanism) turned ten times, one ring. curious what the 4 counts, and whether the bell counts anything at all. next: the party blower (paper) or the child's shoe (chance), one at a time. pencil still neglected."
+  },
+  {
+   "day": 6,
+   "at": "sat 2 jan, 06:43",
+   "note": "middle of: the child's shoe (chance), used three times, poked, laced in white, moved to open floor by the gobstopper, outline sign. curious whether a guess can be checked against the weather. next: the party blower (paper) or the white bread (grows), one at a time. pencil still neglected."
   }
  ],
  "wishes": [
@@ -124,7 +129,7 @@
  "touched": {
   "weather": 20,
   "time": 21,
-  "chance": 12,
+  "chance": 25,
   "magnet": 16,
   "grows": 13,
   "shy": 24,
@@ -143,15 +148,10 @@
   "glows": 15,
   "broken": 16,
   "mine": 6,
-  "book": 24,
+  "book": 25,
   "gherkin": 23
  },
  "acts": [
-  [
-   "windup",
-   "gherkin",
-   "edible"
-  ],
   [
    "radio",
    "gherkin",
@@ -160,6 +160,9 @@
   [
    "shy",
    "mechanism"
+  ],
+  [
+   "chance"
   ]
  ]
 }

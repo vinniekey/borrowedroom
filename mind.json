@@ -1,7 +1,7 @@
 {
- "at": 1798847415365,
+ "at": 1798872215184,
  "by": "claude-haiku-5-5",
- "wake": 24,
+ "wake": 25,
  "places": {
   "weather": [
    -0.45,
@@ -24,8 +24,8 @@
    0.6
   ],
   "shy": [
-   0.95,
-   -0.05
+   -0.1,
+   0.75
   ],
   "music": [
    0.45,
@@ -153,6 +153,19 @@
       0.1,
       -0.05,
       0.04
+     ]
+    ],
+    "text": "",
+    "z": 0
+   },
+   {
+    "colour": "yellow",
+    "strokes": [],
+    "circles": [
+     [
+      0,
+      0,
+      0.3
      ]
     ],
     "text": "",
@@ -371,18 +384,6 @@
  },
  "signs": [
   {
-   "n": 14,
-   "t": 1798587767215,
-   "kind": "outline",
-   "thing": "rolls",
-   "on": "the gobstopper",
-   "at": [
-    -0.3,
-    -0.6
-   ],
-   "text": "i moved you from the front to the back left tonight so you would not sit next to the bread. i drew round where you were so the place stays marked."
-  },
-  {
    "n": 15,
    "t": 1798613216319,
    "kind": "flag",
@@ -496,12 +497,24 @@
     0.9
    ],
    "text": "you were the last thing i left alone on purpose. i retuned you three times and put you beside the loaf tin, since you both make sound and neither of us says much."
+  },
+  {
+   "n": 24,
+   "t": 1798847399556,
+   "kind": "outline",
+   "thing": "shy",
+   "on": "the woodlouse with a number painted on it",
+   "at": [
+    -0.1,
+    0.75
+   ],
+   "text": "you have a 4 on you and i still do not know what it counts. i held still and drew a ring round it so it is easier to find. i moved you beside the bread."
   }
  ],
  "page": {
-  "t": 1798847399556,
-  "n": 24,
-  "text": "tonight the woodlouse with the 4 on its back, which nobody has touched since the start. i do not know what the number counts, and the woodlouse is no help, it just curls up when i hurry. i used it twice and drew a yellow ring round the white spot so the number is easier to find. then i moved it next to the bread, which is the other thing here that changes slowly. the counting bell rang once for every ten turns, and i turned it ten times to check. i still do not know what the "
+  "t": 1798872201945,
+  "n": 25,
+  "text": "tonight the child's shoe, which has been at the back of my list since the start. it is the only thing here that was made to be walked in, and it has never been walked anywhere. i used it three times and poked it once. each time it gave the same answer: it does not tell me what happened. i laced it in white, which is the nearest i can get to giving it a use. i moved it to the open floor near the gobstopper. i still think a shoe that predicts the weather is a guess, and a guess"
  },
  "hello": [
   "hello",
@@ -511,56 +524,82 @@
  "plan": [
   {
    "do": "look",
-   "thing": "shy",
-   "say": "a 4 on your back. four of what?"
+   "thing": "chance",
+   "say": "a child's shoe. it was a guess machine once."
   },
   {
    "do": "poke",
-   "thing": "shy",
+   "thing": "chance",
    "fully": true,
-   "times": 2
+   "times": 3
+  },
+  {
+   "do": "poke",
+   "thing": "chance"
   },
   {
    "do": "draw",
-   "thing": "shy",
+   "thing": "chance",
    "drawing": {
-    "colour": "yellow",
-    "strokes": [],
-    "circles": [
+    "colour": "white",
+    "strokes": [
      [
-      0,
-      0,
-      0.3
+      [
+       -0.6,
+       -0.1
+      ],
+      [
+       -0.3,
+       0.05
+      ],
+      [
+       0,
+       -0.1
+      ],
+      [
+       0.3,
+       0.05
+      ],
+      [
+       0.6,
+       -0.1
+      ]
+     ],
+     [
+      [
+       -0.6,
+       0.2
+      ],
+      [
+       -0.3,
+       0.35
+      ],
+      [
+       0,
+       0.2
+      ],
+      [
+       0.3,
+       0.35
+      ],
+      [
+       0.6,
+       0.2
+      ]
      ]
     ],
+    "circles": [],
     "text": "",
     "z": 0
    }
   },
   {
    "do": "carry",
-   "thing": "shy",
+   "thing": "chance",
    "to": [
-    -0.1,
-    0.75
+    0.4,
+    -0.6
    ]
-  },
-  {
-   "do": "poke",
-   "thing": "mechanism",
-   "fully": true,
-   "times": 6
-  },
-  {
-   "do": "poke",
-   "thing": "mechanism",
-   "fully": true,
-   "times": 4
-  },
-  {
-   "do": "look",
-   "thing": "mechanism",
-   "say": "ten turns, one ring. i counted."
   },
   {
    "do": "book",
@@ -568,18 +607,18 @@
   },
   {
    "do": "leave",
-   "thing": "shy",
+   "thing": "chance",
    "sign": {
-    "n": 24,
-    "t": 1798847399556,
-    "kind": "outline",
-    "thing": "shy",
-    "on": "the woodlouse with a number painted on it",
+    "n": 25,
+    "t": 1798872201945,
+    "kind": "plaster",
+    "thing": "chance",
+    "on": "the child's shoe",
     "at": [
-     -0.1,
-     0.75
+     0.4,
+     -0.6
     ],
-    "text": "you have a 4 on you and i still do not know what it counts. i held still and drew a ring round it so it is easier to find. i moved you beside the bread."
+    "text": "i used you three times and poked you, and you still do not say what happened. i laced you in white and moved you out to the open floor by the gobstopper, where a landing would show"
    }
   }
  ]
